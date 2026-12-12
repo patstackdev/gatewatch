@@ -76,7 +76,7 @@ $gatewatch_redirect = $gatewatch_redirect_input !== ''
     ? wp_validate_redirect($gatewatch_redirect_input, '')
     : '';
 
-$gatewatch_loading_text = __('Please wait...', 'gatewatch');
+$gatewatch_loading_text = __('Please wait...', 'gatewatch-custom-admin-login-page');
 ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
@@ -88,7 +88,7 @@ $gatewatch_loading_text = __('Please wait...', 'gatewatch');
         <?php
         printf(
             /* translators: %s: Site name. */
-            esc_html__('%s - Log In', 'gatewatch'),
+            esc_html__('%s - Log In', 'gatewatch-custom-admin-login-page'),
             esc_html(get_bloginfo('name'))
         );
         ?>
@@ -236,11 +236,11 @@ $gatewatch_loading_text = __('Please wait...', 'gatewatch');
 
         <?php if ($gatewatch_captcha_error) : ?>
             <div class="gatewatch-error" role="alert">
-                <?php esc_html_e('CAPTCHA verification failed. Please try again.', 'gatewatch'); ?>
+                <?php esc_html_e('CAPTCHA verification failed. Please try again.', 'gatewatch-custom-admin-login-page'); ?>
             </div>
         <?php elseif ($gatewatch_login_error) : ?>
             <div class="gatewatch-error" role="alert">
-                <?php esc_html_e('Incorrect username or password.', 'gatewatch'); ?>
+                <?php esc_html_e('Incorrect username or password.', 'gatewatch-custom-admin-login-page'); ?>
             </div>
         <?php endif; ?>
 
@@ -250,7 +250,7 @@ $gatewatch_loading_text = __('Please wait...', 'gatewatch');
 
             <div class="gatewatch-field">
                 <label for="gatewatch-username">
-                    <?php esc_html_e('Username or Email', 'gatewatch'); ?>
+                    <?php esc_html_e('Username or Email', 'gatewatch-custom-admin-login-page'); ?>
                 </label>
 
                 <input
@@ -265,7 +265,7 @@ $gatewatch_loading_text = __('Please wait...', 'gatewatch');
 
             <div class="gatewatch-field">
                 <label for="gatewatch-password">
-                    <?php esc_html_e('Password', 'gatewatch'); ?>
+                    <?php esc_html_e('Password', 'gatewatch-custom-admin-login-page'); ?>
                 </label>
 
                 <input
@@ -279,7 +279,7 @@ $gatewatch_loading_text = __('Please wait...', 'gatewatch');
 
             <label class="gatewatch-remember">
                 <input type="checkbox" name="rememberme" value="1">
-                <?php esc_html_e('Remember Me', 'gatewatch'); ?>
+                <?php esc_html_e('Remember Me', 'gatewatch-custom-admin-login-page'); ?>
             </label>
 
             <?php

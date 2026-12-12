@@ -1,7 +1,7 @@
 
 <?php
 /**
- * Plugin Name: Gatewatch – Custom Login & Access Control
+ * Plugin Name: Gatewatch – Custom Admin Login Page
  * Plugin URI: https://www.patrickcodes.com/plugins/gatewatch-login-wordpress
  * Description: Replace the default WordPress login experience with a custom login page.
  * Version: 1.0.0
@@ -9,7 +9,7 @@
  * Author URI: https://www.patrickcodes.com
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: gatewatch
+ * Text Domain: gatewatch-custom-admin-login-page
  * Domain Path: /languages
  */
 
@@ -43,7 +43,7 @@ register_activation_hook(__FILE__, function () {
     add_option('gatewatch_settings', [
         'enabled' => 0,
         'login_slug' => 'vault',
-        'button_text' => __('Log In', 'gatewatch'),
+        'button_text' => __('Log In', 'gatewatch-custom-admin-login-page'),
         'logo' => 0,
         'logo_width' => 200,
         'button_bg' => '#2271b1',

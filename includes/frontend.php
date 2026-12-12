@@ -150,8 +150,8 @@ function gatewatch_block_admin() {
     nocache_headers();
 
     wp_die(
-        esc_html__('Not Found', 'gatewatch'),
-        esc_html__('404 Not Found', 'gatewatch'),
+        esc_html__('Not Found', 'gatewatch-custom-admin-login-page'),
+        esc_html__('404 Not Found', 'gatewatch-custom-admin-login-page'),
         [
             'response' => 404,
         ]
@@ -442,8 +442,8 @@ function gatewatch_process_login() {
 
     if (!wp_verify_nonce($nonce, 'gatewatch_login')) {
         wp_die(
-            esc_html__('Invalid login request.', 'gatewatch'),
-            esc_html__('Login Error', 'gatewatch'),
+            esc_html__('Invalid login request.', 'gatewatch-custom-admin-login-page'),
+            esc_html__('Login Error', 'gatewatch-custom-admin-login-page'),
             [
                 'response' => 403,
             ]
@@ -537,8 +537,8 @@ function gatewatch_load_login_template() {
 
     if (!file_exists($template)) {
         wp_die(
-            esc_html__('Gatewatch: Login template not found.', 'gatewatch'),
-            esc_html__('Login Error', 'gatewatch'),
+            esc_html__('Gatewatch: Login template not found.', 'gatewatch-custom-admin-login-page'),
+            esc_html__('Login Error', 'gatewatch-custom-admin-login-page'),
             [
                 'response' => 500,
             ]

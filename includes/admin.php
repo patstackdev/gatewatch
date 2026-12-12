@@ -124,7 +124,7 @@ add_action('admin_init', function () {
                     add_settings_error(
                         'gatewatch_settings',
                         'gatewatch_turnstile_credentials',
-                        __('Cloudflare Turnstile requires both a site key and secret.', 'gatewatch'),
+                        __('Cloudflare Turnstile requires both a site key and secret.', 'gatewatch-custom-admin-login-page'),
                         'error'
                     );
 
@@ -135,7 +135,7 @@ add_action('admin_init', function () {
                     add_settings_error(
                         'gatewatch_settings',
                         'gatewatch_recaptcha_credentials',
-                        __('Google reCAPTCHA requires both a site key and secret.', 'gatewatch'),
+                        __('Google reCAPTCHA requires both a site key and secret.', 'gatewatch-custom-admin-login-page'),
                         'error'
                     );
 
@@ -171,10 +171,10 @@ add_action('admin_init', function () {
 
 add_action('admin_menu', function () {
     add_options_page(
-        __('Gatewatch', 'gatewatch'),
-        __('Gatewatch', 'gatewatch'),
+        __('Gatewatch', 'gatewatch-custom-admin-login-page'),
+        __('Gatewatch', 'gatewatch-custom-admin-login-page'),
         'manage_options',
-        'gatewatch',
+        'gatewatch-custom-admin-login-page',
         'gatewatch_settings_page'
     );
 });
@@ -189,9 +189,9 @@ add_action('admin_enqueue_scripts', function ($hook) {
     wp_enqueue_script('wp-color-picker');
 
     $translations = [
-        'selectLogo' => __('Select Login Logo', 'gatewatch'),
-        'useLogo' => __('Use this logo', 'gatewatch'),
-        'logoAlt' => __('Login logo', 'gatewatch'),
+        'selectLogo' => __('Select Login Logo', 'gatewatch-custom-admin-login-page'),
+        'useLogo' => __('Use this logo', 'gatewatch-custom-admin-login-page'),
+        'logoAlt' => __('Login logo', 'gatewatch-custom-admin-login-page'),
     ];
 
     wp_add_inline_script(
@@ -304,7 +304,7 @@ add_action('admin_post_gatewatch_factory_reset', 'gatewatch_factory_reset');
 
 function gatewatch_factory_reset() {
     if (!current_user_can('manage_options')) {
-        wp_die(esc_html__('You do not have permission to reset Gatewatch settings.', 'gatewatch'));
+        wp_die(esc_html__('You do not have permission to reset Gatewatch settings.', 'gatewatch-custom-admin-login-page'));
     }
 
     check_admin_referer('gatewatch_factory_reset');
@@ -382,7 +382,7 @@ function gatewatch_settings_page() {
 
     <div class="wrap gatewatch-settings">
 
-        <h1><?php esc_html_e('Gatewatch', 'gatewatch'); ?></h1>
+        <h1><?php esc_html_e('Gatewatch', 'gatewatch-custom-admin-login-page'); ?></h1>
 
         <?php
         if (
@@ -393,7 +393,7 @@ function gatewatch_settings_page() {
             ?>
             <div class="notice notice-success is-dismissible">
                 <p>
-                    <?php esc_html_e('Fresh start! Gatewatch is back to its factory settings.', 'gatewatch'); ?>
+                    <?php esc_html_e('Fresh start! Gatewatch is back to its factory settings.', 'gatewatch-custom-admin-login-page'); ?>
                 </p>
             </div>
             <?php
@@ -402,19 +402,19 @@ function gatewatch_settings_page() {
 
         <h2 class="nav-tab-wrapper">
             <a href="<?php echo esc_url(admin_url('options-general.php?page=gatewatch&tab=general')); ?>" class="nav-tab <?php echo $tab === 'general' ? 'nav-tab-active' : ''; ?>">
-                <?php esc_html_e('General', 'gatewatch'); ?>
+                <?php esc_html_e('General', 'gatewatch-custom-admin-login-page'); ?>
             </a>
 
             <a href="<?php echo esc_url(admin_url('options-general.php?page=gatewatch&tab=design')); ?>" class="nav-tab <?php echo $tab === 'design' ? 'nav-tab-active' : ''; ?>">
-                <?php esc_html_e('Design', 'gatewatch'); ?>
+                <?php esc_html_e('Design', 'gatewatch-custom-admin-login-page'); ?>
             </a>
 
             <a href="<?php echo esc_url(admin_url('options-general.php?page=gatewatch&tab=redirects')); ?>" class="nav-tab <?php echo $tab === 'redirects' ? 'nav-tab-active' : ''; ?>">
-                <?php esc_html_e('Redirects', 'gatewatch'); ?>
+                <?php esc_html_e('Redirects', 'gatewatch-custom-admin-login-page'); ?>
             </a>
 
             <a href="<?php echo esc_url(admin_url('options-general.php?page=gatewatch&tab=captcha')); ?>" class="nav-tab <?php echo $tab === 'captcha' ? 'nav-tab-active' : ''; ?>">
-                <?php esc_html_e('Captcha', 'gatewatch'); ?>
+                <?php esc_html_e('Captcha', 'gatewatch-custom-admin-login-page'); ?>
             </a>
         </h2>
 
@@ -425,13 +425,13 @@ function gatewatch_settings_page() {
                 <div class="gatewatch-main">
                     <?php if ($tab === 'general') : ?>
                         <div class="gatewatch-card">
-                            <h2><?php esc_html_e('General Settings', 'gatewatch'); ?></h2>
-                            <p class="description"><?php esc_html_e('Configure your custom login page.', 'gatewatch'); ?></p>
+                            <h2><?php esc_html_e('General Settings', 'gatewatch-custom-admin-login-page'); ?></h2>
+                            <p class="description"><?php esc_html_e('Configure your custom login page.', 'gatewatch-custom-admin-login-page'); ?></p>
 
                             <table class="form-table" role="presentation">
 
                                 <tr>
-                                    <th scope="row"><?php esc_html_e('Enable Gatewatch', 'gatewatch'); ?></th>
+                                    <th scope="row"><?php esc_html_e('Enable Gatewatch', 'gatewatch-custom-admin-login-page'); ?></th>
                                     <td>
                                         <label>
                                             <input type="hidden" name="gatewatch_settings[enabled]" value="0">
@@ -441,14 +441,14 @@ function gatewatch_settings_page() {
                                                 value="1"
                                                 <?php checked($gatewatch_settings['enabled'] ?? 0, 1); ?>
                                             >
-                                            <?php esc_html_e('Enable custom login page', 'gatewatch'); ?>
+                                            <?php esc_html_e('Enable custom login page', 'gatewatch-custom-admin-login-page'); ?>
                                         </label>
                                     </td>
                                 </tr>
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-login-slug"><?php esc_html_e('Login URL', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-login-slug"><?php esc_html_e('Login URL', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <code><?php echo esc_html(home_url('/')); ?></code>
@@ -464,7 +464,7 @@ function gatewatch_settings_page() {
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-button-text"><?php esc_html_e('Button Text', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-button-text"><?php esc_html_e('Button Text', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -481,19 +481,19 @@ function gatewatch_settings_page() {
                         </div>
                     <?php elseif ($tab === 'design') : ?>
                         <div class="gatewatch-card">
-                            <h2><?php esc_html_e('Logo', 'gatewatch'); ?></h2>
-                            <p class="description"><?php esc_html_e('Customize the logo displayed on your login page.', 'gatewatch'); ?></p>
+                            <h2><?php esc_html_e('Logo', 'gatewatch-custom-admin-login-page'); ?></h2>
+                            <p class="description"><?php esc_html_e('Customize the logo displayed on your login page.', 'gatewatch-custom-admin-login-page'); ?></p>
 
                             <table class="form-table" role="presentation">
 
                                 <tr>
-                                    <th scope="row"><?php esc_html_e('Logo Image', 'gatewatch'); ?></th>
+                                    <th scope="row"><?php esc_html_e('Logo Image', 'gatewatch-custom-admin-login-page'); ?></th>
                                     <td>
                                         <div id="gatewatch-logo-preview">
                                             <?php if ($gatewatch_logo_url) : ?>
                                                 <img
                                                     src="<?php echo esc_url($gatewatch_logo_url); ?>"
-                                                    alt="<?php esc_attr_e('Login logo', 'gatewatch'); ?>"
+                                                    alt="<?php esc_attr_e('Login logo', 'gatewatch-custom-admin-login-page'); ?>"
                                                     style="max-width:200px;height:auto;display:block;margin-bottom:10px;"
                                                 >
                                             <?php endif; ?>
@@ -507,18 +507,18 @@ function gatewatch_settings_page() {
                                         >
 
                                         <button type="button" class="button" id="gatewatch-upload-logo">
-                                            <?php esc_html_e('Select Logo', 'gatewatch'); ?>
+                                            <?php esc_html_e('Select Logo', 'gatewatch-custom-admin-login-page'); ?>
                                         </button>
 
                                         <button type="button" class="button" id="gatewatch-remove-logo">
-                                            <?php esc_html_e('Remove Logo', 'gatewatch'); ?>
+                                            <?php esc_html_e('Remove Logo', 'gatewatch-custom-admin-login-page'); ?>
                                         </button>
                                     </td>
                                 </tr>
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-logo-width"><?php esc_html_e('Logo Max Width', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-logo-width"><?php esc_html_e('Logo Max Width', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <div class="gatewatch-number-control">
@@ -526,7 +526,7 @@ function gatewatch_settings_page() {
                                                 type="button"
                                                 class="gatewatch-number-btn"
                                                 data-action="decrease"
-                                                aria-label="<?php esc_attr_e('Decrease logo width', 'gatewatch'); ?>"
+                                                aria-label="<?php esc_attr_e('Decrease logo width', 'gatewatch-custom-admin-login-page'); ?>"
                                             >−</button>
 
                                             <input
@@ -544,27 +544,27 @@ function gatewatch_settings_page() {
                                                 type="button"
                                                 class="gatewatch-number-btn"
                                                 data-action="increase"
-                                                aria-label="<?php esc_attr_e('Increase logo width', 'gatewatch'); ?>"
+                                                aria-label="<?php esc_attr_e('Increase logo width', 'gatewatch-custom-admin-login-page'); ?>"
                                             >+</button>
 
                                             <span>px</span>
                                         </div>
 
-                                        <p class="description"><?php esc_html_e('Maximum width of the logo. Height will scale automatically.', 'gatewatch'); ?></p>
+                                        <p class="description"><?php esc_html_e('Maximum width of the logo. Height will scale automatically.', 'gatewatch-custom-admin-login-page'); ?></p>
                                     </td>
                                 </tr>
                             </table>
                         </div>
 
                         <div class="gatewatch-card">
-                            <h2><?php esc_html_e('Login Button', 'gatewatch'); ?></h2>
-                            <p class="description"><?php esc_html_e('Customize the appearance of the login button.', 'gatewatch'); ?></p>
+                            <h2><?php esc_html_e('Login Button', 'gatewatch-custom-admin-login-page'); ?></h2>
+                            <p class="description"><?php esc_html_e('Customize the appearance of the login button.', 'gatewatch-custom-admin-login-page'); ?></p>
 
                             <table class="form-table" role="presentation">
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-button-bg"><?php esc_html_e('Background', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-button-bg"><?php esc_html_e('Background', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -580,7 +580,7 @@ function gatewatch_settings_page() {
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-button-text-color"><?php esc_html_e('Text Color', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-button-text-color"><?php esc_html_e('Text Color', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -596,7 +596,7 @@ function gatewatch_settings_page() {
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-button-hover-bg"><?php esc_html_e('Hover Background', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-button-hover-bg"><?php esc_html_e('Hover Background', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -612,7 +612,7 @@ function gatewatch_settings_page() {
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-button-hover-text"><?php esc_html_e('Hover Text Color', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-button-hover-text"><?php esc_html_e('Hover Text Color', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -644,8 +644,8 @@ function gatewatch_settings_page() {
                         ?>
 
                         <div class="gatewatch-card">
-                            <h2><?php esc_html_e('Role Redirects', 'gatewatch'); ?></h2>
-                            <p class="description"><?php esc_html_e('Choose where users should be redirected after successfully logging in.', 'gatewatch'); ?></p>
+                            <h2><?php esc_html_e('Role Redirects', 'gatewatch-custom-admin-login-page'); ?></h2>
+                            <p class="description"><?php esc_html_e('Choose where users should be redirected after successfully logging in.', 'gatewatch-custom-admin-login-page'); ?></p>
 
                             <table class="form-table" role="presentation">
                                 <?php foreach ($roles as $role_slug => $role_data) : ?>
@@ -661,11 +661,11 @@ function gatewatch_settings_page() {
                                                 class="regular-text"
                                             >
                                                 <option value="admin" <?php selected($role_redirects[$role_slug] ?? 'admin', 'admin'); ?>>
-                                                    <?php esc_html_e('Default WP Admin', 'gatewatch'); ?>
+                                                    <?php esc_html_e('Default WP Admin', 'gatewatch-custom-admin-login-page'); ?>
                                                 </option>
 
                                                 <option value="home" <?php selected($role_redirects[$role_slug] ?? 'admin', 'home'); ?>>
-                                                    <?php esc_html_e('Default Homepage', 'gatewatch'); ?>
+                                                    <?php esc_html_e('Default Homepage', 'gatewatch-custom-admin-login-page'); ?>
                                                 </option>
 
                                                 <?php foreach ($pages as $page) : ?>
@@ -687,14 +687,14 @@ function gatewatch_settings_page() {
                         </div>
                     <?php elseif ($tab === 'captcha') : ?>
                         <div class="gatewatch-card">
-                            <h2><?php esc_html_e('CAPTCHA Protection', 'gatewatch'); ?></h2>
-                            <p class="description"><?php esc_html_e('Protect your forms against automated submissions and unwanted bots.', 'gatewatch'); ?></p>
+                            <h2><?php esc_html_e('CAPTCHA Protection', 'gatewatch-custom-admin-login-page'); ?></h2>
+                            <p class="description"><?php esc_html_e('Protect your forms against automated submissions and unwanted bots.', 'gatewatch-custom-admin-login-page'); ?></p>
 
                             <table class="form-table" role="presentation">
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-captcha-provider"><?php esc_html_e('CAPTCHA Provider', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-captcha-provider"><?php esc_html_e('CAPTCHA Provider', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <select
@@ -703,15 +703,15 @@ function gatewatch_settings_page() {
                                             class="regular-text gatewatch-captcha-provider"
                                         >
                                             <option value="none" <?php selected($gatewatch_settings['captcha_provider'] ?? 'none', 'none'); ?>>
-                                                <?php esc_html_e('Disabled', 'gatewatch'); ?>
+                                                <?php esc_html_e('Disabled', 'gatewatch-custom-admin-login-page'); ?>
                                             </option>
 
                                             <option value="turnstile" <?php selected($gatewatch_settings['captcha_provider'] ?? 'none', 'turnstile'); ?>>
-                                                <?php esc_html_e('Cloudflare Turnstile', 'gatewatch'); ?>
+                                                <?php esc_html_e('Cloudflare Turnstile', 'gatewatch-custom-admin-login-page'); ?>
                                             </option>
 
                                             <option value="recaptcha" <?php selected($gatewatch_settings['captcha_provider'] ?? 'none', 'recaptcha'); ?>>
-                                                <?php esc_html_e('Google reCAPTCHA', 'gatewatch'); ?>
+                                                <?php esc_html_e('Google reCAPTCHA', 'gatewatch-custom-admin-login-page'); ?>
                                             </option>
                                         </select>
                                     </td>
@@ -721,33 +721,33 @@ function gatewatch_settings_page() {
                         </div>
 
                         <div class="gatewatch-card gatewatch-captcha-settings" data-provider="turnstile">
-                            <h2><?php esc_html_e('Cloudflare Turnstile', 'gatewatch'); ?></h2>
+                            <h2><?php esc_html_e('Cloudflare Turnstile', 'gatewatch-custom-admin-login-page'); ?></h2>
                             <p class="description">
-                                <?php esc_html_e('Configure your Cloudflare Turnstile credentials.', 'gatewatch'); ?>
+                                <?php esc_html_e('Configure your Cloudflare Turnstile credentials.', 'gatewatch-custom-admin-login-page'); ?>
                                 <!-- phpcs:ignore PluginCheck.CodeAnalysis.Offloading.OffloadedContent -- External link to Cloudflare's Turnstile dashboard; no assets or scripts are loaded remotely. -->
                                 <a href="https://dash.cloudflare.com/?to=/:account/turnstile" target="_blank" rel="noopener noreferrer">
-                                    <?php esc_html_e('Get your API keys', 'gatewatch'); ?>
+                                    <?php esc_html_e('Get your API keys', 'gatewatch-custom-admin-login-page'); ?>
                                 </a>
                             </p>
 
                             <div class="gatewatch-captcha-info">
-                                <strong><?php esc_html_e('Getting started', 'gatewatch'); ?></strong>
+                                <strong><?php esc_html_e('Getting started', 'gatewatch-custom-admin-login-page'); ?></strong>
                                 <ol>
-                                    <li><?php esc_html_e('Open the Cloudflare dashboard and go to Turnstile.', 'gatewatch'); ?></li>
-                                    <li><?php esc_html_e('Add a new widget and give it a name.', 'gatewatch'); ?></li>
-                                    <li><?php esc_html_e('Add your website domain to the hostname list.', 'gatewatch'); ?></li>
-                                    <li><?php esc_html_e('Choose the Managed widget mode and create it.', 'gatewatch'); ?></li>
-                                    <li><?php esc_html_e('Copy the Site Key and Secret Key into the fields below.', 'gatewatch'); ?></li>
+                                    <li><?php esc_html_e('Open the Cloudflare dashboard and go to Turnstile.', 'gatewatch-custom-admin-login-page'); ?></li>
+                                    <li><?php esc_html_e('Add a new widget and give it a name.', 'gatewatch-custom-admin-login-page'); ?></li>
+                                    <li><?php esc_html_e('Add your website domain to the hostname list.', 'gatewatch-custom-admin-login-page'); ?></li>
+                                    <li><?php esc_html_e('Choose the Managed widget mode and create it.', 'gatewatch-custom-admin-login-page'); ?></li>
+                                    <li><?php esc_html_e('Copy the Site Key and Secret Key into the fields below.', 'gatewatch-custom-admin-login-page'); ?></li>
                                 </ol>
                                 <a href="https://developers.cloudflare.com/turnstile/get-started/" target="_blank" rel="noopener noreferrer">
-                                    <?php esc_html_e('View setup guide', 'gatewatch'); ?> →
+                                    <?php esc_html_e('View setup guide', 'gatewatch-custom-admin-login-page'); ?> →
                                 </a>
                             </div>
 
                             <table class="form-table" role="presentation">
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-turnstile-site-key"><?php esc_html_e('Site Key', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-turnstile-site-key"><?php esc_html_e('Site Key', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -763,7 +763,7 @@ function gatewatch_settings_page() {
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-turnstile-secret-key"><?php esc_html_e('Secret Key', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-turnstile-secret-key"><?php esc_html_e('Secret Key', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -776,8 +776,8 @@ function gatewatch_settings_page() {
                                             placeholder="<?php
                                                 echo esc_attr(
                                                     !empty($gatewatch_settings['turnstile_secret_key'])
-                                                        ? __('Saved — leave blank to keep current key', 'gatewatch')
-                                                        : __('Enter your secret key', 'gatewatch')
+                                                        ? __('Saved — leave blank to keep current key', 'gatewatch-custom-admin-login-page')
+                                                        : __('Enter your secret key', 'gatewatch-custom-admin-login-page')
                                                 );
                                             ?>"
                                         >
@@ -787,40 +787,40 @@ function gatewatch_settings_page() {
                         </div>
 
                         <div class="gatewatch-card gatewatch-captcha-settings" data-provider="recaptcha">
-                            <h2><?php esc_html_e('Google reCAPTCHA', 'gatewatch'); ?></h2>
+                            <h2><?php esc_html_e('Google reCAPTCHA', 'gatewatch-custom-admin-login-page'); ?></h2>
                             
                             <p class="description">
-                                <?php esc_html_e('Configure your Google reCAPTCHA credentials.', 'gatewatch'); ?>
+                                <?php esc_html_e('Configure your Google reCAPTCHA credentials.', 'gatewatch-custom-admin-login-page'); ?>
                                 <a href="https://www.google.com/recaptcha/admin/" target="_blank" rel="noopener noreferrer">
-                                    <?php esc_html_e('Get your API keys', 'gatewatch'); ?>
+                                    <?php esc_html_e('Get your API keys', 'gatewatch-custom-admin-login-page'); ?>
                                 </a>.
                             </p>
 
                             <div class="gatewatch-captcha-info gatewatch-recaptcha-info">
-                                <strong><?php esc_html_e('Getting started', 'gatewatch'); ?></strong>
+                                <strong><?php esc_html_e('Getting started', 'gatewatch-custom-admin-login-page'); ?></strong>
 
                                 <ol>
-                                    <li><?php esc_html_e('Open the Google reCAPTCHA admin console.', 'gatewatch'); ?></li>
-                                    <li><?php esc_html_e('Register a new website and give it a label.', 'gatewatch'); ?></li>
-                                    <li><?php esc_html_e('Add your website domain to the domain list.', 'gatewatch'); ?></li>
+                                    <li><?php esc_html_e('Open the Google reCAPTCHA admin console.', 'gatewatch-custom-admin-login-page'); ?></li>
+                                    <li><?php esc_html_e('Register a new website and give it a label.', 'gatewatch-custom-admin-login-page'); ?></li>
+                                    <li><?php esc_html_e('Add your website domain to the domain list.', 'gatewatch-custom-admin-login-page'); ?></li>
                                     <li class="gatewatch-recaptcha-v3-info">
-                                        <?php esc_html_e('Choose reCAPTCHA v3 as the type. Gatewatch uses score-based verification.', 'gatewatch'); ?>
+                                        <?php esc_html_e('Choose reCAPTCHA v3 as the type. Gatewatch uses score-based verification.', 'gatewatch-custom-admin-login-page'); ?>
                                     </li>
                                     <li class="gatewatch-recaptcha-v2-info">
-                                        <?php esc_html_e('Choose reCAPTCHA v2 and select the "I am not a robot" Checkbox option.', 'gatewatch'); ?>
+                                        <?php esc_html_e('Choose reCAPTCHA v2 and select the "I am not a robot" Checkbox option.', 'gatewatch-custom-admin-login-page'); ?>
                                     </li>
-                                    <li><?php esc_html_e('Accept the terms and register your website.', 'gatewatch'); ?></li>
-                                    <li><?php esc_html_e('Copy the Site Key and Secret Key into the fields below.', 'gatewatch'); ?></li>
+                                    <li><?php esc_html_e('Accept the terms and register your website.', 'gatewatch-custom-admin-login-page'); ?></li>
+                                    <li><?php esc_html_e('Copy the Site Key and Secret Key into the fields below.', 'gatewatch-custom-admin-login-page'); ?></li>
                                 </ol>
 
                                 <a href="https://developers.google.com/recaptcha/docs/faq" target="_blank" rel="noopener noreferrer">
-                                    <?php esc_html_e('View setup guide', 'gatewatch'); ?> →
+                                    <?php esc_html_e('View setup guide', 'gatewatch-custom-admin-login-page'); ?> →
                                 </a>
                             </div>
 
                             <table class="form-table" role="presentation">
                                 <tr>
-                                    <th scope="row"><?php esc_html_e('reCAPTCHA Version', 'gatewatch'); ?></th>
+                                    <th scope="row"><?php esc_html_e('reCAPTCHA Version', 'gatewatch-custom-admin-login-page'); ?></th>
                                     <td>
                                         <fieldset>
                                             <label>
@@ -830,7 +830,7 @@ function gatewatch_settings_page() {
                                                     value="v3"
                                                     <?php checked($gatewatch_settings['recaptcha_version'] ?? 'v3', 'v3'); ?>
                                                 >
-                                                <?php esc_html_e('reCAPTCHA v3 (Score-based)', 'gatewatch'); ?>
+                                                <?php esc_html_e('reCAPTCHA v3 (Score-based)', 'gatewatch-custom-admin-login-page'); ?>
                                             </label>
 
                                             <br>
@@ -842,7 +842,7 @@ function gatewatch_settings_page() {
                                                     value="v2"
                                                     <?php checked($gatewatch_settings['recaptcha_version'] ?? 'v3', 'v2'); ?>
                                                 >
-                                                <?php esc_html_e('reCAPTCHA v2 (Checkbox)', 'gatewatch'); ?>
+                                                <?php esc_html_e('reCAPTCHA v2 (Checkbox)', 'gatewatch-custom-admin-login-page'); ?>
                                             </label>
                                         </fieldset>
                                     </td>
@@ -850,7 +850,7 @@ function gatewatch_settings_page() {
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-recaptcha-site-key"><?php esc_html_e('Site Key', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-recaptcha-site-key"><?php esc_html_e('Site Key', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -866,7 +866,7 @@ function gatewatch_settings_page() {
 
                                 <tr>
                                     <th scope="row">
-                                        <label for="gatewatch-recaptcha-secret-key"><?php esc_html_e('Secret Key', 'gatewatch'); ?></label>
+                                        <label for="gatewatch-recaptcha-secret-key"><?php esc_html_e('Secret Key', 'gatewatch-custom-admin-login-page'); ?></label>
                                     </th>
                                     <td>
                                         <input
@@ -879,8 +879,8 @@ function gatewatch_settings_page() {
                                             placeholder="<?php
                                                 echo esc_attr(
                                                     !empty($gatewatch_settings['recaptcha_secret_key'])
-                                                        ? __('Saved — leave blank to keep current key', 'gatewatch')
-                                                        : __('Enter your secret key', 'gatewatch')
+                                                        ? __('Saved — leave blank to keep current key', 'gatewatch-custom-admin-login-page')
+                                                        : __('Enter your secret key', 'gatewatch-custom-admin-login-page')
                                                 );
                                             ?>"
                                         >
@@ -890,30 +890,30 @@ function gatewatch_settings_page() {
                         </div>
                     <?php endif; ?>
 
-                    <?php submit_button(__('Save Settings', 'gatewatch')); ?>
+                    <?php submit_button(__('Save Settings', 'gatewatch-custom-admin-login-page')); ?>
                 </div>
 
                 <aside class="gatewatch-sidebar">
                     <div class="gatewatch-card">
-                        <h2><?php esc_html_e('Documentation', 'gatewatch'); ?></h2>
+                        <h2><?php esc_html_e('Documentation', 'gatewatch-custom-admin-login-page'); ?></h2>
 
                         <p>
-                            <?php esc_html_e('Need help configuring Gatewatch? Here are a few things to get you started.', 'gatewatch'); ?>
+                            <?php esc_html_e('Need help configuring Gatewatch? Here are a few things to get you started.', 'gatewatch-custom-admin-login-page'); ?>
                         </p>
 
                         <ol>
-                            <li><?php esc_html_e('Configure your custom login URL under General.', 'gatewatch'); ?></li>
-                            <li><?php esc_html_e('Customize your login page under Design.', 'gatewatch'); ?></li>
-                            <li><?php esc_html_e('Set up role-based redirects under Redirects.', 'gatewatch'); ?></li>
-                            <li><?php esc_html_e('Configure CAPTCHA protection under Captcha.', 'gatewatch'); ?></li>
+                            <li><?php esc_html_e('Configure your custom login URL under General.', 'gatewatch-custom-admin-login-page'); ?></li>
+                            <li><?php esc_html_e('Customize your login page under Design.', 'gatewatch-custom-admin-login-page'); ?></li>
+                            <li><?php esc_html_e('Set up role-based redirects under Redirects.', 'gatewatch-custom-admin-login-page'); ?></li>
+                            <li><?php esc_html_e('Configure CAPTCHA protection under Captcha.', 'gatewatch-custom-admin-login-page'); ?></li>
                         </ol>
                     </div>
 
                     <div class="gatewatch-card">
-                        <h2><?php esc_html_e('Need Support?', 'gatewatch'); ?></h2>
+                        <h2><?php esc_html_e('Need Support?', 'gatewatch-custom-admin-login-page'); ?></h2>
 
                         <p>
-                            <?php esc_html_e('Having trouble or have a question? Get in touch through my website.', 'gatewatch'); ?>
+                            <?php esc_html_e('Having trouble or have a question? Get in touch through my website.', 'gatewatch-custom-admin-login-page'); ?>
                         </p>
 
                         <a
@@ -922,23 +922,23 @@ function gatewatch_settings_page() {
                             rel="noopener noreferrer"
                             class="button button-primary"
                         >
-                            <?php esc_html_e('Visit Website', 'gatewatch'); ?>
+                            <?php esc_html_e('Visit Website', 'gatewatch-custom-admin-login-page'); ?>
                         </a>
                     </div>
 
                     <div class="gatewatch-card">
-                        <h2><?php esc_html_e('Factory Reset', 'gatewatch'); ?></h2>
+                        <h2><?php esc_html_e('Factory Reset', 'gatewatch-custom-admin-login-page'); ?></h2>
 
                         <p>
-                            <?php esc_html_e('Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults.', 'gatewatch'); ?>
+                            <?php esc_html_e('Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults.', 'gatewatch-custom-admin-login-page'); ?>
                         </p>
 
                         <a
                             href="<?php echo esc_url(wp_nonce_url(admin_url('admin-post.php?action=gatewatch_factory_reset'), 'gatewatch_factory_reset')); ?>"
                             class="button button-secondary gatewatch-reset-button"
-                            onclick="return confirm('<?php echo esc_js(__('Are you sure? This will reset all Gatewatch settings.', 'gatewatch')); ?>');"
+                            onclick="return confirm('<?php echo esc_js(__('Are you sure? This will reset all Gatewatch settings.', 'gatewatch-custom-admin-login-page')); ?>');"
                         >
-                            <?php esc_html_e('Reset Gatewatch', 'gatewatch'); ?>
+                            <?php esc_html_e('Reset Gatewatch', 'gatewatch-custom-admin-login-page'); ?>
                         </a>
                     </div>
                 </aside>
