@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Log In"
+msgstr "ログイン"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "一般"
+
+msgid "Design"
+msgstr "デザイン"
+
+msgid "Redirects"
+msgstr "リダイレクト"
+
+msgid "Captcha"
+msgstr "CAPTCHA"
+
+msgid "General Settings"
+msgstr "一般設定"
+
+msgid "Configure your custom login page."
+msgstr "カスタムログインページを設定します。"
+
+msgid "Enable Gatewatch"
+msgstr "Gatewatchを有効化"
+
+msgid "Enable custom login page"
+msgstr "カスタムログインページを有効化"
+
+msgid "Login URL"
+msgstr "ログインURL"
+
+msgid "Button Text"
+msgstr "ボタンのテキスト"
+
+msgid "Save Settings"
+msgstr "設定を保存"
+
+msgid "Logo"
+msgstr "ロゴ"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "ログインページに表示するロゴをカスタマイズします。"
+
+msgid "Logo Image"
+msgstr "ロゴ画像"
+
+msgid "Select Logo"
+msgstr "ロゴを選択"
+
+msgid "Remove Logo"
+msgstr "ロゴを削除"
+
+msgid "Logo Max Width"
+msgstr "ロゴの最大幅"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "ロゴの最大幅です。高さは自動的に調整されます。"
+
+msgid "Login Button"
+msgstr "ログインボタン"
+
+msgid "Customize the appearance of the login button."
+msgstr "ログインボタンの外観をカスタマイズします。"
+
+msgid "Background"
+msgstr "背景色"
+
+msgid "Text Color"
+msgstr "文字色"
+
+msgid "Hover Background"
+msgstr "ホバー時の背景色"
+
+msgid "Hover Text Color"
+msgstr "ホバー時の文字色"
+
+msgid "Login logo"
+msgstr "ログインロゴ"
+
+msgid "Decrease logo width"
+msgstr "ロゴの幅を縮小"
+
+msgid "Increase logo width"
+msgstr "ロゴの幅を拡大"
+
+msgid "Role Redirects"
+msgstr "ユーザー権限別リダイレクト"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "ログイン成功後にユーザーを転送するページを選択します。"
+
+msgid "Default WP Admin"
+msgstr "WordPress管理画面"
+
+msgid "Default Homepage"
+msgstr "デフォルトのホームページ"
+
+msgid "WooCommerce My Account"
+msgstr "WooCommerceのマイアカウント"
+
+msgid "CAPTCHA Protection"
+msgstr "CAPTCHA保護"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "自動送信や迷惑なボットからフォームを保護します。"
+
+msgid "CAPTCHA Provider"
+msgstr "CAPTCHAプロバイダー"
+
+msgid "Disabled"
+msgstr "無効"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "Cloudflare Turnstileの認証情報を設定します。"
+
+msgid "Get your API keys"
+msgstr "APIキーを取得"
+
+msgid "Site Key"
+msgstr "サイトキー"
+
+msgid "Secret Key"
+msgstr "シークレットキー"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "保存済み — 現在のキーを保持するには空欄のままにしてください"
+
+msgid "Enter your secret key"
+msgstr "シークレットキーを入力"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "Google reCAPTCHAの認証情報を設定します。"
+
+msgid "reCAPTCHA Version"
+msgstr "reCAPTCHAのバージョン"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3（スコア判定方式）"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2（チェックボックス方式）"
+
+msgid "Select Login Logo"
+msgstr "ログインロゴを選択"
+
+msgid "Use this logo"
+msgstr "このロゴを使用"
+
+msgid "Not Found"
+msgstr "見つかりません"
+
+msgid "404 Not Found"
+msgstr "404 ページが見つかりません"
+
+msgid "Invalid login request."
+msgstr "無効なログインリクエストです。"
+
+msgid "Login Error"
+msgstr "ログインエラー"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch：ログインテンプレートが見つかりません。"
+
+msgid "%s - Log In"
+msgstr "%s - ログイン"
+
+msgid "Incorrect username or password."
+msgstr "ユーザー名またはパスワードが正しくありません。"
+
+msgid "Username or Email"
+msgstr "ユーザー名またはメールアドレス"
+
+msgid "Password"
+msgstr "パスワード"
+
+msgid "Remember Me"
+msgstr "ログイン状態を保存"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "CAPTCHA認証に失敗しました。もう一度お試しください。"
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "Gatewatchの設定をリセットする権限がありません。"
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "気分一新！Gatewatchの設定を初期状態に戻しました。"
+
+msgid "Factory Reset"
+msgstr "初期設定にリセット"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "心機一転したいときや、何か問題が発生したときは、Gatewatchを初期状態に戻しましょう。プラグインのすべての設定がデフォルト値に復元されます。"
+
+msgid "Reset Gatewatch"
+msgstr "Gatewatchをリセット"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "本当に実行しますか？Gatewatchのすべての設定がリセットされます。"
+
+msgid "Please wait..."
+msgstr "お待ちください..."

@@ -36,6 +36,33 @@ if (isset($_GET['login']) && is_string($_GET['login'])) {
 // phpcs:enable WordPress.Security.NonceVerification.Recommended
 
 $gatewatch_login_error = ($gatewatch_login_status === 'failed');
+$gatewatch_captcha_error = ($gatewatch_login_status === 'captcha_failed');
+
+$gatewatch_captcha_provider = $gatewatch_settings['captcha_provider'] ?? 'none';
+$gatewatch_turnstile_site_key = $gatewatch_settings['turnstile_site_key'] ?? '';
+
+$gatewatch_show_turnstile = (
+    $gatewatch_captcha_provider === 'turnstile' &&
+    is_string($gatewatch_turnstile_site_key) &&
+    $gatewatch_turnstile_site_key !== ''
+);
+
+$gatewatch_recaptcha_version = $gatewatch_settings['recaptcha_version'] ?? 'v3';
+$gatewatch_recaptcha_site_key = $gatewatch_settings['recaptcha_site_key'] ?? '';
+
+$gatewatch_show_recaptcha = (
+    $gatewatch_captcha_provider === 'recaptcha' &&
+    $gatewatch_recaptcha_version === 'v2' &&
+    is_string($gatewatch_recaptcha_site_key) &&
+    $gatewatch_recaptcha_site_key !== ''
+);
+
+$gatewatch_show_recaptcha_v3 = (
+    $gatewatch_captcha_provider === 'recaptcha' &&
+    $gatewatch_recaptcha_version === 'v3' &&
+    is_string($gatewatch_recaptcha_site_key) &&
+    $gatewatch_recaptcha_site_key !== ''
+);
 
 $gatewatch_redirect_input = '';
 
@@ -48,6 +75,8 @@ if (isset($_GET['redirect_to']) && is_string($_GET['redirect_to'])) {
 $gatewatch_redirect = $gatewatch_redirect_input !== ''
     ? wp_validate_redirect($gatewatch_redirect_input, '')
     : '';
+
+$gatewatch_loading_text = __('Please wait...', 'gatewatch');
 ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
@@ -66,6 +95,26 @@ $gatewatch_redirect = $gatewatch_redirect_input !== ''
     </title>
 
     <?php wp_head(); ?>
+
+    <?php if ($gatewatch_show_turnstile) { ?>
+        <script
+            src="https://challenges.cloudflare.com/turnstile/v0/api.js"
+            async
+            defer
+        ></script>
+    <?php } elseif ($gatewatch_show_recaptcha) { ?>
+        <script
+            src="https://www.google.com/recaptcha/api.js"
+            async
+            defer
+        ></script>
+    <?php } elseif ($gatewatch_show_recaptcha_v3) { ?>
+        <script
+            src="https://www.google.com/recaptcha/api.js?render=<?php echo esc_attr($gatewatch_recaptcha_site_key); ?>"
+            async
+            defer
+        ></script>
+    <?php } ?>
 
     <style>
         * {
@@ -160,6 +209,17 @@ $gatewatch_redirect = $gatewatch_redirect_input !== ''
             color: #b42318;
             font-size: 14px;
         }
+
+        .gatewatch-captcha {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .gatewatch-button:disabled {
+            opacity: .7;
+            cursor: wait;
+        }
     </style>
 </head>
 
@@ -174,7 +234,11 @@ $gatewatch_redirect = $gatewatch_redirect_input !== ''
             >
         <?php endif; ?>
 
-        <?php if ($gatewatch_login_error) : ?>
+        <?php if ($gatewatch_captcha_error) : ?>
+            <div class="gatewatch-error" role="alert">
+                <?php esc_html_e('CAPTCHA verification failed. Please try again.', 'gatewatch'); ?>
+            </div>
+        <?php elseif ($gatewatch_login_error) : ?>
             <div class="gatewatch-error" role="alert">
                 <?php esc_html_e('Incorrect username or password.', 'gatewatch'); ?>
             </div>
@@ -218,6 +282,28 @@ $gatewatch_redirect = $gatewatch_redirect_input !== ''
                 <?php esc_html_e('Remember Me', 'gatewatch'); ?>
             </label>
 
+            <?php
+            if ($gatewatch_show_turnstile) {
+                ?>
+                <div class="gatewatch-captcha">
+                    <div
+                        class="cf-turnstile"
+                        data-sitekey="<?php echo esc_attr($gatewatch_turnstile_site_key); ?>"
+                    ></div>
+                </div>
+                <?php
+            } elseif ($gatewatch_show_recaptcha) {
+                ?>
+                <div class="gatewatch-captcha">
+                    <div
+                        class="g-recaptcha"
+                        data-sitekey="<?php echo esc_attr($gatewatch_recaptcha_site_key); ?>"
+                    ></div>
+                </div>
+                <?php
+            }
+            ?>
+
             <input
                 type="hidden"
                 name="redirect_to"
@@ -227,11 +313,93 @@ $gatewatch_redirect = $gatewatch_redirect_input !== ''
             <button type="submit" class="gatewatch-button">
                 <?php echo esc_html($gatewatch_button_text); ?>
             </button>
-
         </form>
+
+        <?php if ($gatewatch_show_recaptcha_v3) { ?>
+            <script>
+                document.addEventListener('DOMContentLoaded', function () {
+                    const form = document.querySelector('.gatewatch form');
+                    const loadingButtonText = '<?php echo esc_js($gatewatch_loading_text); ?>';
+
+                    if (!form) {
+                        return;
+                    }
+
+                    const button = form.querySelector('button[type="submit"]');
+                    const originalButtonText = button ? button.textContent : '';
+                    let submitting = false;
+                    let processing = false;
+
+                    function resetButton() {
+                        processing = false;
+
+                        if (button) {
+                            button.disabled = false;
+                            button.textContent = originalButtonText;
+                        }
+                    }
+
+                    form.addEventListener('submit', function (event) {
+                        if (submitting) {
+                            return;
+                        }
+
+                        event.preventDefault();
+
+                        if (processing) {
+                            return;
+                        }
+
+                        if (typeof grecaptcha === 'undefined') {
+                            alert('CAPTCHA could not be loaded. Please check your connection and try again.');
+                            return;
+                        }
+
+                        processing = true;
+
+                        if (button) {
+                            button.disabled = true;
+                            button.textContent = loadingButtonText;
+                        }
+
+                        grecaptcha.ready(function () {
+                            grecaptcha.execute(
+                                '<?php echo esc_js($gatewatch_recaptcha_site_key); ?>',
+                                {
+                                    action: 'gatewatch_login'
+                                }
+                            ).then(function (token) {
+                                if (!token) {
+                                    resetButton();
+                                    alert('CAPTCHA verification could not be completed. Please try again.');
+                                    return;
+                                }
+
+                                let input = form.querySelector(
+                                    'input[name="g-recaptcha-response"]'
+                                );
+
+                                if (!input) {
+                                    input = document.createElement('input');
+                                    input.type = 'hidden';
+                                    input.name = 'g-recaptcha-response';
+                                    form.appendChild(input);
+                                }
+
+                                input.value = token;
+                                submitting = true;
+                                form.requestSubmit();
+                            }).catch(function () {
+                                resetButton();
+                                alert('CAPTCHA verification could not be completed. Please try again.');
+                            });
+                        });
+                    });
+                });
+            </script>
+        <?php } ?>
     </main>
 
     <?php wp_footer(); ?>
-
 </body>
 </html>

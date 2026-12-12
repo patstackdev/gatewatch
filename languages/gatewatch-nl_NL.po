@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Log In"
+msgstr "Inloggen"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Design"
+msgstr "Ontwerp"
+
+msgid "Redirects"
+msgstr "Doorverwijzingen"
+
+msgid "Captcha"
+msgstr "Captcha"
+
+msgid "General Settings"
+msgstr "Algemene instellingen"
+
+msgid "Configure your custom login page."
+msgstr "Configureer je aangepaste inlogpagina."
+
+msgid "Enable Gatewatch"
+msgstr "Gatewatch inschakelen"
+
+msgid "Enable custom login page"
+msgstr "Aangepaste inlogpagina inschakelen"
+
+msgid "Login URL"
+msgstr "Inlog-URL"
+
+msgid "Button Text"
+msgstr "Knoptekst"
+
+msgid "Save Settings"
+msgstr "Instellingen opslaan"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "Pas het logo aan dat op je inlogpagina wordt weergegeven."
+
+msgid "Logo Image"
+msgstr "Logo-afbeelding"
+
+msgid "Select Logo"
+msgstr "Logo selecteren"
+
+msgid "Remove Logo"
+msgstr "Logo verwijderen"
+
+msgid "Logo Max Width"
+msgstr "Maximale logobreedte"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "Maximale breedte van het logo. De hoogte wordt automatisch aangepast."
+
+msgid "Login Button"
+msgstr "Inlogknop"
+
+msgid "Customize the appearance of the login button."
+msgstr "Pas het uiterlijk van de inlogknop aan."
+
+msgid "Background"
+msgstr "Achtergrond"
+
+msgid "Text Color"
+msgstr "Tekstkleur"
+
+msgid "Hover Background"
+msgstr "Achtergrond bij aanwijzen"
+
+msgid "Hover Text Color"
+msgstr "Tekstkleur bij aanwijzen"
+
+msgid "Login logo"
+msgstr "Inloglogo"
+
+msgid "Decrease logo width"
+msgstr "Logobreedte verkleinen"
+
+msgid "Increase logo width"
+msgstr "Logobreedte vergroten"
+
+msgid "Role Redirects"
+msgstr "Doorverwijzingen per rol"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "Kies waar gebruikers na een succesvolle login naartoe worden doorgestuurd."
+
+msgid "Default WP Admin"
+msgstr "Standaard WordPress-beheer"
+
+msgid "Default Homepage"
+msgstr "Standaard startpagina"
+
+msgid "WooCommerce My Account"
+msgstr "Mijn WooCommerce-account"
+
+msgid "CAPTCHA Protection"
+msgstr "CAPTCHA-beveiliging"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "Bescherm je formulieren tegen automatische inzendingen en ongewenste bots."
+
+msgid "CAPTCHA Provider"
+msgstr "CAPTCHA-aanbieder"
+
+msgid "Disabled"
+msgstr "Uitgeschakeld"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "Configureer je Cloudflare Turnstile-inloggegevens."
+
+msgid "Get your API keys"
+msgstr "API-sleutels ophalen"
+
+msgid "Site Key"
+msgstr "Sitesleutel"
+
+msgid "Secret Key"
+msgstr "Geheime sleutel"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "Opgeslagen — laat leeg om de huidige sleutel te behouden"
+
+msgid "Enter your secret key"
+msgstr "Voer je geheime sleutel in"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "Configureer je Google reCAPTCHA-inloggegevens."
+
+msgid "reCAPTCHA Version"
+msgstr "reCAPTCHA-versie"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3 (op basis van score)"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2 (selectievakje)"
+
+msgid "Select Login Logo"
+msgstr "Inloglogo selecteren"
+
+msgid "Use this logo"
+msgstr "Dit logo gebruiken"
+
+msgid "Not Found"
+msgstr "Niet gevonden"
+
+msgid "404 Not Found"
+msgstr "404 Niet gevonden"
+
+msgid "Invalid login request."
+msgstr "Ongeldig inlogverzoek."
+
+msgid "Login Error"
+msgstr "Inlogfout"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch: inlogsjabloon niet gevonden."
+
+msgid "%s - Log In"
+msgstr "%s - Inloggen"
+
+msgid "Incorrect username or password."
+msgstr "Onjuiste gebruikersnaam of wachtwoord."
+
+msgid "Username or Email"
+msgstr "Gebruikersnaam of e-mailadres"
+
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "Remember Me"
+msgstr "Onthoud mij"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "CAPTCHA-verificatie mislukt. Probeer het opnieuw."
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "Je hebt geen toestemming om de Gatewatch-instellingen te herstellen."
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "Een frisse start! Gatewatch is teruggezet naar de fabrieksinstellingen."
+
+msgid "Factory Reset"
+msgstr "Fabrieksinstellingen herstellen"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "Tijd voor een frisse start of werkt er iets niet meer? Zet Gatewatch terug naar het begin. Alle plugininstellingen worden teruggezet naar de standaardwaarden."
+
+msgid "Reset Gatewatch"
+msgstr "Gatewatch herstellen"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "Weet je het zeker? Hiermee worden alle Gatewatch-instellingen hersteld."
+
+msgid "Please wait..."
+msgstr "Even geduld..."

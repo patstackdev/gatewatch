@@ -1,0 +1,222 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: it_IT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Log In"
+msgstr "Accedi"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "Generale"
+
+msgid "Design"
+msgstr "Design"
+
+msgid "Redirects"
+msgstr "Reindirizzamenti"
+
+msgid "Captcha"
+msgstr "Captcha"
+
+msgid "General Settings"
+msgstr "Impostazioni generali"
+
+msgid "Configure your custom login page."
+msgstr "Configura la tua pagina di accesso personalizzata."
+
+msgid "Enable Gatewatch"
+msgstr "Attiva Gatewatch"
+
+msgid "Enable custom login page"
+msgstr "Attiva la pagina di accesso personalizzata"
+
+msgid "Login URL"
+msgstr "URL di accesso"
+
+msgid "Button Text"
+msgstr "Testo del pulsante"
+
+msgid "Save Settings"
+msgstr "Salva impostazioni"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "Personalizza il logo visualizzato nella pagina di accesso."
+
+msgid "Logo Image"
+msgstr "Immagine del logo"
+
+msgid "Select Logo"
+msgstr "Seleziona logo"
+
+msgid "Remove Logo"
+msgstr "Rimuovi logo"
+
+msgid "Logo Max Width"
+msgstr "Larghezza massima del logo"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "Larghezza massima del logo. L'altezza verrà ridimensionata automaticamente."
+
+msgid "Login Button"
+msgstr "Pulsante di accesso"
+
+msgid "Customize the appearance of the login button."
+msgstr "Personalizza l'aspetto del pulsante di accesso."
+
+msgid "Background"
+msgstr "Sfondo"
+
+msgid "Text Color"
+msgstr "Colore del testo"
+
+msgid "Hover Background"
+msgstr "Sfondo al passaggio del mouse"
+
+msgid "Hover Text Color"
+msgstr "Colore del testo al passaggio del mouse"
+
+msgid "Login logo"
+msgstr "Logo di accesso"
+
+msgid "Decrease logo width"
+msgstr "Riduci la larghezza del logo"
+
+msgid "Increase logo width"
+msgstr "Aumenta la larghezza del logo"
+
+msgid "Role Redirects"
+msgstr "Reindirizzamenti per ruolo"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "Scegli dove reindirizzare gli utenti dopo aver effettuato l'accesso."
+
+msgid "Default WP Admin"
+msgstr "Bacheca WordPress predefinita"
+
+msgid "Default Homepage"
+msgstr "Homepage predefinita"
+
+msgid "WooCommerce My Account"
+msgstr "Il mio account WooCommerce"
+
+msgid "CAPTCHA Protection"
+msgstr "Protezione CAPTCHA"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "Proteggi i tuoi moduli dagli invii automatici e dai bot indesiderati."
+
+msgid "CAPTCHA Provider"
+msgstr "Fornitore CAPTCHA"
+
+msgid "Disabled"
+msgstr "Disattivato"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "Configura le credenziali di Cloudflare Turnstile."
+
+msgid "Get your API keys"
+msgstr "Ottieni le chiavi API"
+
+msgid "Site Key"
+msgstr "Chiave del sito"
+
+msgid "Secret Key"
+msgstr "Chiave segreta"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "Salvata — lascia vuoto per mantenere la chiave attuale"
+
+msgid "Enter your secret key"
+msgstr "Inserisci la chiave segreta"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "Configura le credenziali di Google reCAPTCHA."
+
+msgid "reCAPTCHA Version"
+msgstr "Versione reCAPTCHA"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3 (basato sul punteggio)"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2 (casella di controllo)"
+
+msgid "Select Login Logo"
+msgstr "Seleziona il logo di accesso"
+
+msgid "Use this logo"
+msgstr "Usa questo logo"
+
+msgid "Not Found"
+msgstr "Non trovato"
+
+msgid "404 Not Found"
+msgstr "404 - Pagina non trovata"
+
+msgid "Invalid login request."
+msgstr "Richiesta di accesso non valida."
+
+msgid "Login Error"
+msgstr "Errore di accesso"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch: modello della pagina di accesso non trovato."
+
+msgid "%s - Log In"
+msgstr "%s - Accedi"
+
+msgid "Incorrect username or password."
+msgstr "Nome utente o password non corretti."
+
+msgid "Username or Email"
+msgstr "Nome utente o indirizzo email"
+
+msgid "Password"
+msgstr "Password"
+
+msgid "Remember Me"
+msgstr "Ricordami"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "Verifica CAPTCHA non riuscita. Riprova."
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "Non hai l'autorizzazione per ripristinare le impostazioni di Gatewatch."
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "Si riparte da zero! Gatewatch è stato ripristinato alle impostazioni di fabbrica."
+
+msgid "Factory Reset"
+msgstr "Ripristino delle impostazioni di fabbrica"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "Vuoi ricominciare da zero o qualcosa non funziona? Riporta Gatewatch allo stato iniziale. Tutte le impostazioni del plugin torneranno ai valori predefiniti."
+
+msgid "Reset Gatewatch"
+msgstr "Ripristina Gatewatch"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "Vuoi continuare? Questa operazione ripristinerà tutte le impostazioni di Gatewatch."

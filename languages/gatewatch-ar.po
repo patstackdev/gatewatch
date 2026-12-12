@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+msgid "Log In"
+msgstr "تسجيل الدخول"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "عام"
+
+msgid "Design"
+msgstr "التصميم"
+
+msgid "Redirects"
+msgstr "إعادة التوجيه"
+
+msgid "Captcha"
+msgstr "CAPTCHA"
+
+msgid "General Settings"
+msgstr "الإعدادات العامة"
+
+msgid "Configure your custom login page."
+msgstr "قم بإعداد صفحة تسجيل الدخول المخصصة."
+
+msgid "Enable Gatewatch"
+msgstr "تفعيل Gatewatch"
+
+msgid "Enable custom login page"
+msgstr "تفعيل صفحة تسجيل الدخول المخصصة"
+
+msgid "Login URL"
+msgstr "رابط تسجيل الدخول"
+
+msgid "Button Text"
+msgstr "نص الزر"
+
+msgid "Save Settings"
+msgstr "حفظ الإعدادات"
+
+msgid "Logo"
+msgstr "الشعار"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "خصص الشعار الذي يظهر في صفحة تسجيل الدخول."
+
+msgid "Logo Image"
+msgstr "صورة الشعار"
+
+msgid "Select Logo"
+msgstr "اختيار الشعار"
+
+msgid "Remove Logo"
+msgstr "إزالة الشعار"
+
+msgid "Logo Max Width"
+msgstr "الحد الأقصى لعرض الشعار"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "الحد الأقصى لعرض الشعار. سيتم ضبط الارتفاع تلقائيًا."
+
+msgid "Login Button"
+msgstr "زر تسجيل الدخول"
+
+msgid "Customize the appearance of the login button."
+msgstr "خصص مظهر زر تسجيل الدخول."
+
+msgid "Background"
+msgstr "الخلفية"
+
+msgid "Text Color"
+msgstr "لون النص"
+
+msgid "Hover Background"
+msgstr "لون الخلفية عند المرور"
+
+msgid "Hover Text Color"
+msgstr "لون النص عند المرور"
+
+msgid "Login logo"
+msgstr "شعار تسجيل الدخول"
+
+msgid "Decrease logo width"
+msgstr "تقليل عرض الشعار"
+
+msgid "Increase logo width"
+msgstr "زيادة عرض الشعار"
+
+msgid "Role Redirects"
+msgstr "إعادة التوجيه حسب الدور"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "اختر الصفحة التي سيتم توجيه المستخدمين إليها بعد تسجيل الدخول بنجاح."
+
+msgid "Default WP Admin"
+msgstr "لوحة تحكم ووردبريس الافتراضية"
+
+msgid "Default Homepage"
+msgstr "الصفحة الرئيسية الافتراضية"
+
+msgid "WooCommerce My Account"
+msgstr "حسابي في WooCommerce"
+
+msgid "CAPTCHA Protection"
+msgstr "الحماية باستخدام CAPTCHA"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "احمِ نماذجك من الإرسال الآلي والروبوتات غير المرغوب فيها."
+
+msgid "CAPTCHA Provider"
+msgstr "مزود CAPTCHA"
+
+msgid "Disabled"
+msgstr "معطل"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "قم بإعداد بيانات اعتماد Cloudflare Turnstile."
+
+msgid "Get your API keys"
+msgstr "الحصول على مفاتيح API"
+
+msgid "Site Key"
+msgstr "مفتاح الموقع"
+
+msgid "Secret Key"
+msgstr "المفتاح السري"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "تم الحفظ — اترك الحقل فارغًا للاحتفاظ بالمفتاح الحالي"
+
+msgid "Enter your secret key"
+msgstr "أدخل المفتاح السري"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "قم بإعداد بيانات اعتماد Google reCAPTCHA."
+
+msgid "reCAPTCHA Version"
+msgstr "إصدار reCAPTCHA"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3 (يعتمد على التقييم)"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2 (مربع اختيار)"
+
+msgid "Select Login Logo"
+msgstr "اختيار شعار تسجيل الدخول"
+
+msgid "Use this logo"
+msgstr "استخدام هذا الشعار"
+
+msgid "Not Found"
+msgstr "غير موجود"
+
+msgid "404 Not Found"
+msgstr "404 غير موجود"
+
+msgid "Invalid login request."
+msgstr "طلب تسجيل دخول غير صالح."
+
+msgid "Login Error"
+msgstr "خطأ في تسجيل الدخول"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch: لم يتم العثور على قالب تسجيل الدخول."
+
+msgid "%s - Log In"
+msgstr "%s - تسجيل الدخول"
+
+msgid "Incorrect username or password."
+msgstr "اسم المستخدم أو كلمة المرور غير صحيحة."
+
+msgid "Username or Email"
+msgstr "اسم المستخدم أو البريد الإلكتروني"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Remember Me"
+msgstr "تذكرني"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "فشل التحقق من CAPTCHA. يرجى المحاولة مرة أخرى."
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "ليس لديك صلاحية إعادة ضبط إعدادات Gatewatch."
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "بداية جديدة! تمت استعادة إعدادات Gatewatch إلى إعدادات المصنع."
+
+msgid "Factory Reset"
+msgstr "إعادة ضبط المصنع"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "هل تريد البدء من جديد أم حدث خطأ ما؟ أعد Gatewatch إلى حالته الأولى. ستتم استعادة جميع إعدادات الإضافة إلى قيمها الافتراضية."
+
+msgid "Reset Gatewatch"
+msgstr "إعادة ضبط Gatewatch"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "هل أنت متأكد؟ سيؤدي ذلك إلى إعادة ضبط جميع إعدادات Gatewatch."
+
+msgid "Please wait..."
+msgstr "يرجى الانتظار..."

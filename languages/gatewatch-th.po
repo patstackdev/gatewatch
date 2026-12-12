@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: th\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Log In"
+msgstr "เข้าสู่ระบบ"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "ทั่วไป"
+
+msgid "Design"
+msgstr "การออกแบบ"
+
+msgid "Redirects"
+msgstr "การเปลี่ยนเส้นทาง"
+
+msgid "Captcha"
+msgstr "Captcha"
+
+msgid "General Settings"
+msgstr "การตั้งค่าทั่วไป"
+
+msgid "Configure your custom login page."
+msgstr "กำหนดค่าหน้าเข้าสู่ระบบแบบกำหนดเองของคุณ"
+
+msgid "Enable Gatewatch"
+msgstr "เปิดใช้งาน Gatewatch"
+
+msgid "Enable custom login page"
+msgstr "เปิดใช้งานหน้าเข้าสู่ระบบแบบกำหนดเอง"
+
+msgid "Login URL"
+msgstr "URL สำหรับเข้าสู่ระบบ"
+
+msgid "Button Text"
+msgstr "ข้อความบนปุ่ม"
+
+msgid "Save Settings"
+msgstr "บันทึกการตั้งค่า"
+
+msgid "Logo"
+msgstr "โลโก้"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "ปรับแต่งโลโก้ที่แสดงบนหน้าเข้าสู่ระบบของคุณ"
+
+msgid "Logo Image"
+msgstr "รูปภาพโลโก้"
+
+msgid "Select Logo"
+msgstr "เลือกโลโก้"
+
+msgid "Remove Logo"
+msgstr "ลบโลโก้"
+
+msgid "Logo Max Width"
+msgstr "ความกว้างสูงสุดของโลโก้"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "ความกว้างสูงสุดของโลโก้ โดยความสูงจะปรับตามสัดส่วนโดยอัตโนมัติ"
+
+msgid "Login Button"
+msgstr "ปุ่มเข้าสู่ระบบ"
+
+msgid "Customize the appearance of the login button."
+msgstr "ปรับแต่งรูปลักษณ์ของปุ่มเข้าสู่ระบบ"
+
+msgid "Background"
+msgstr "พื้นหลัง"
+
+msgid "Text Color"
+msgstr "สีข้อความ"
+
+msgid "Hover Background"
+msgstr "สีพื้นหลังเมื่อวางเมาส์"
+
+msgid "Hover Text Color"
+msgstr "สีข้อความเมื่อวางเมาส์"
+
+msgid "Login logo"
+msgstr "โลโก้หน้าเข้าสู่ระบบ"
+
+msgid "Decrease logo width"
+msgstr "ลดความกว้างของโลโก้"
+
+msgid "Increase logo width"
+msgstr "เพิ่มความกว้างของโลโก้"
+
+msgid "Role Redirects"
+msgstr "การเปลี่ยนเส้นทางตามบทบาทผู้ใช้"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "เลือกตำแหน่งที่ต้องการให้ผู้ใช้ไปหลังจากเข้าสู่ระบบสำเร็จ"
+
+msgid "Default WP Admin"
+msgstr "หน้าแผงควบคุม WordPress เริ่มต้น"
+
+msgid "Default Homepage"
+msgstr "หน้าแรกเริ่มต้น"
+
+msgid "WooCommerce My Account"
+msgstr "บัญชีของฉัน WooCommerce"
+
+msgid "CAPTCHA Protection"
+msgstr "การป้องกันด้วย CAPTCHA"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "ปกป้องแบบฟอร์มของคุณจากการส่งข้อมูลอัตโนมัติและบอตที่ไม่พึงประสงค์"
+
+msgid "CAPTCHA Provider"
+msgstr "ผู้ให้บริการ CAPTCHA"
+
+msgid "Disabled"
+msgstr "ปิดใช้งาน"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "กำหนดค่าข้อมูลรับรอง Cloudflare Turnstile ของคุณ"
+
+msgid "Get your API keys"
+msgstr "รับ API Keys ของคุณ"
+
+msgid "Site Key"
+msgstr "Site Key"
+
+msgid "Secret Key"
+msgstr "Secret Key"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "บันทึกแล้ว — เว้นว่างไว้เพื่อใช้คีย์ปัจจุบันต่อไป"
+
+msgid "Enter your secret key"
+msgstr "ป้อน Secret Key ของคุณ"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "กำหนดค่าข้อมูลรับรอง Google reCAPTCHA ของคุณ"
+
+msgid "reCAPTCHA Version"
+msgstr "เวอร์ชัน reCAPTCHA"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3 (ระบบให้คะแนน)"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2 (ช่องทำเครื่องหมาย)"
+
+msgid "Select Login Logo"
+msgstr "เลือกโลโก้หน้าเข้าสู่ระบบ"
+
+msgid "Use this logo"
+msgstr "ใช้โลโก้นี้"
+
+msgid "Not Found"
+msgstr "ไม่พบหน้า"
+
+msgid "404 Not Found"
+msgstr "404 ไม่พบหน้า"
+
+msgid "Invalid login request."
+msgstr "คำขอเข้าสู่ระบบไม่ถูกต้อง"
+
+msgid "Login Error"
+msgstr "เกิดข้อผิดพลาดในการเข้าสู่ระบบ"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch: ไม่พบเทมเพลตหน้าเข้าสู่ระบบ"
+
+msgid "%s - Log In"
+msgstr "%s - เข้าสู่ระบบ"
+
+msgid "Incorrect username or password."
+msgstr "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
+
+msgid "Username or Email"
+msgstr "ชื่อผู้ใช้หรืออีเมล"
+
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid "Remember Me"
+msgstr "จดจำฉัน"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "การยืนยัน CAPTCHA ไม่สำเร็จ กรุณาลองอีกครั้ง"
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "คุณไม่มีสิทธิ์รีเซ็ตการตั้งค่า Gatewatch"
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "เริ่มต้นใหม่กันเถอะ! Gatewatch กลับสู่การตั้งค่าเริ่มต้นจากโรงงานแล้ว"
+
+msgid "Factory Reset"
+msgstr "รีเซ็ตเป็นค่าเริ่มต้น"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "อยากเริ่มต้นใหม่หรือมีบางอย่างทำงานผิดพลาดใช่ไหม? คืนค่า Gatewatch ให้เหมือนวันแรก การตั้งค่าปลั๊กอินทั้งหมดจะถูกคืนเป็นค่าเริ่มต้น"
+
+msgid "Reset Gatewatch"
+msgstr "รีเซ็ต Gatewatch"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "คุณแน่ใจหรือไม่? การดำเนินการนี้จะรีเซ็ตการตั้งค่า Gatewatch ทั้งหมด"
+
+msgid "Please wait..."
+msgstr "กรุณารอสักครู่..."

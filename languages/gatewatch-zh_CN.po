@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Log In"
+msgstr "登录"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "常规"
+
+msgid "Design"
+msgstr "设计"
+
+msgid "Redirects"
+msgstr "重定向"
+
+msgid "Captcha"
+msgstr "验证码"
+
+msgid "General Settings"
+msgstr "常规设置"
+
+msgid "Configure your custom login page."
+msgstr "配置您的自定义登录页面。"
+
+msgid "Enable Gatewatch"
+msgstr "启用 Gatewatch"
+
+msgid "Enable custom login page"
+msgstr "启用自定义登录页面"
+
+msgid "Login URL"
+msgstr "登录网址"
+
+msgid "Button Text"
+msgstr "按钮文字"
+
+msgid "Save Settings"
+msgstr "保存设置"
+
+msgid "Logo"
+msgstr "徽标"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "自定义登录页面上显示的徽标。"
+
+msgid "Logo Image"
+msgstr "徽标图片"
+
+msgid "Select Logo"
+msgstr "选择徽标"
+
+msgid "Remove Logo"
+msgstr "移除徽标"
+
+msgid "Logo Max Width"
+msgstr "徽标最大宽度"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "徽标的最大宽度。高度将自动缩放。"
+
+msgid "Login Button"
+msgstr "登录按钮"
+
+msgid "Customize the appearance of the login button."
+msgstr "自定义登录按钮的外观。"
+
+msgid "Background"
+msgstr "背景颜色"
+
+msgid "Text Color"
+msgstr "文字颜色"
+
+msgid "Hover Background"
+msgstr "悬停背景颜色"
+
+msgid "Hover Text Color"
+msgstr "悬停文字颜色"
+
+msgid "Login logo"
+msgstr "登录徽标"
+
+msgid "Decrease logo width"
+msgstr "缩小徽标宽度"
+
+msgid "Increase logo width"
+msgstr "增加徽标宽度"
+
+msgid "Role Redirects"
+msgstr "按用户角色重定向"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "选择用户成功登录后要跳转到的页面。"
+
+msgid "Default WP Admin"
+msgstr "默认 WordPress 管理后台"
+
+msgid "Default Homepage"
+msgstr "默认首页"
+
+msgid "WooCommerce My Account"
+msgstr "WooCommerce 我的账户"
+
+msgid "CAPTCHA Protection"
+msgstr "CAPTCHA 防护"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "保护您的表单，防止自动提交和不受欢迎的机器人。"
+
+msgid "CAPTCHA Provider"
+msgstr "CAPTCHA 服务提供商"
+
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "配置您的 Cloudflare Turnstile 凭据。"
+
+msgid "Get your API keys"
+msgstr "获取 API 密钥"
+
+msgid "Site Key"
+msgstr "站点密钥"
+
+msgid "Secret Key"
+msgstr "密钥"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "已保存 — 留空以保留当前密钥"
+
+msgid "Enter your secret key"
+msgstr "输入您的密钥"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "配置您的 Google reCAPTCHA 凭据。"
+
+msgid "reCAPTCHA Version"
+msgstr "reCAPTCHA 版本"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3（基于评分）"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2（复选框）"
+
+msgid "Select Login Logo"
+msgstr "选择登录徽标"
+
+msgid "Use this logo"
+msgstr "使用此徽标"
+
+msgid "Not Found"
+msgstr "未找到"
+
+msgid "404 Not Found"
+msgstr "404 未找到"
+
+msgid "Invalid login request."
+msgstr "无效的登录请求。"
+
+msgid "Login Error"
+msgstr "登录错误"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch：未找到登录模板。"
+
+msgid "%s - Log In"
+msgstr "%s - 登录"
+
+msgid "Incorrect username or password."
+msgstr "用户名或密码不正确。"
+
+msgid "Username or Email"
+msgstr "用户名或电子邮箱"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Remember Me"
+msgstr "记住我"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "CAPTCHA 验证失败。请重试。"
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "您没有权限重置 Gatewatch 设置。"
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "重新开始！Gatewatch 已恢复出厂设置。"
+
+msgid "Factory Reset"
+msgstr "恢复出厂设置"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "想重新开始，或者遇到了问题？将 Gatewatch 恢复到初始状态。所有插件设置都将恢复为默认值。"
+
+msgid "Reset Gatewatch"
+msgstr "重置 Gatewatch"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "您确定吗？这将重置 Gatewatch 的所有设置。"
+
+msgid "Please wait..."
+msgstr "请稍候..."

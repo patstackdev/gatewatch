@@ -218,6 +218,209 @@ function gatewatch_get_role_redirect($user) {
 }
 
 /**
+ * Verify a Cloudflare Turnstile response.
+ */
+function gatewatch_verify_turnstile() {
+    $settings = gatewatch_get_settings();
+
+    $site_key = $settings['turnstile_site_key'] ?? '';
+    $secret_key = $settings['turnstile_secret_key'] ?? '';
+
+    if (
+        !is_string($site_key) ||
+        $site_key === '' ||
+        !is_string($secret_key) ||
+        $secret_key === ''
+    ) {
+        return false;
+    }
+
+    $token = isset($_POST['cf-turnstile-response']) && is_string($_POST['cf-turnstile-response'])
+        ? sanitize_text_field(wp_unslash($_POST['cf-turnstile-response']))
+        : '';
+
+    if ($token === '') {
+        return false;
+    }
+
+    $body = [
+        'secret'   => $secret_key,
+        'response' => $token,
+    ];
+
+    if (isset($_SERVER['REMOTE_ADDR']) && is_string($_SERVER['REMOTE_ADDR'])) {
+        $remote_ip = sanitize_text_field(wp_unslash($_SERVER['REMOTE_ADDR']));
+
+        if (filter_var($remote_ip, FILTER_VALIDATE_IP)) {
+            $body['remoteip'] = $remote_ip;
+        }
+    }
+
+    $response = wp_remote_post(
+        'https://challenges.cloudflare.com/turnstile/v0/siteverify',
+        [
+            'timeout' => 10,
+            'body'    => $body,
+        ]
+    );
+
+    if (is_wp_error($response)) {
+        return false;
+    }
+
+    if (wp_remote_retrieve_response_code($response) !== 200) {
+        return false;
+    }
+
+    $result = json_decode(wp_remote_retrieve_body($response), true);
+
+    return is_array($result) && !empty($result['success']);
+}
+
+/**
+ * Verify a Google reCAPTCHA v2 response.
+ */
+function gatewatch_verify_recaptcha_v2() {
+    $settings = gatewatch_get_settings();
+
+    $site_key = $settings['recaptcha_site_key'] ?? '';
+    $secret_key = $settings['recaptcha_secret_key'] ?? '';
+
+    if (
+        !is_string($site_key) ||
+        $site_key === '' ||
+        !is_string($secret_key) ||
+        $secret_key === ''
+    ) {
+        return false;
+    }
+
+    $token = isset($_POST['g-recaptcha-response']) && is_string($_POST['g-recaptcha-response'])
+        ? sanitize_text_field(wp_unslash($_POST['g-recaptcha-response']))
+        : '';
+
+    if ($token === '') {
+        return false;
+    }
+
+    $body = [
+        'secret'   => $secret_key,
+        'response' => $token,
+    ];
+
+    if (isset($_SERVER['REMOTE_ADDR']) && is_string($_SERVER['REMOTE_ADDR'])) {
+        $remote_ip = sanitize_text_field(wp_unslash($_SERVER['REMOTE_ADDR']));
+
+        if (filter_var($remote_ip, FILTER_VALIDATE_IP)) {
+            $body['remoteip'] = $remote_ip;
+        }
+    }
+
+    $response = wp_remote_post(
+        'https://www.google.com/recaptcha/api/siteverify',
+        [
+            'timeout' => 10,
+            'body'    => $body,
+        ]
+    );
+
+    if (is_wp_error($response)) {
+        return false;
+    }
+
+    if (wp_remote_retrieve_response_code($response) !== 200) {
+        return false;
+    }
+
+    $result = json_decode(wp_remote_retrieve_body($response), true);
+
+    if (!is_array($result) || empty($result['success'])) {
+        return false;
+    }
+
+    // Verify that the response belongs to this website.
+    $expected_hostname = wp_parse_url(home_url(), PHP_URL_HOST);
+    $response_hostname = $result['hostname'] ?? '';
+
+    return (
+        is_string($expected_hostname) &&
+        is_string($response_hostname) &&
+        strtolower($expected_hostname) === strtolower($response_hostname)
+    );
+}
+
+function gatewatch_verify_recaptcha_v3() {
+    $settings = gatewatch_get_settings();
+
+    $site_key = $settings['recaptcha_site_key'] ?? '';
+    $secret_key = $settings['recaptcha_secret_key'] ?? '';
+
+    if (
+        !is_string($site_key) ||
+        $site_key === '' ||
+        !is_string($secret_key) ||
+        $secret_key === ''
+    ) {
+        return false;
+    }
+
+    $token = isset($_POST['g-recaptcha-response']) && is_string($_POST['g-recaptcha-response'])
+        ? sanitize_text_field(wp_unslash($_POST['g-recaptcha-response']))
+        : '';
+
+    if ($token === '') {
+        return false;
+    }
+
+    $response = wp_remote_post(
+        'https://www.google.com/recaptcha/api/siteverify',
+        [
+            'timeout' => 10,
+            'body'    => [
+                'secret'   => $secret_key,
+                'response' => $token,
+            ],
+        ]
+    );
+
+    if (is_wp_error($response)) {
+        return false;
+    }
+
+    if (wp_remote_retrieve_response_code($response) !== 200) {
+        return false;
+    }
+
+    $result = json_decode(wp_remote_retrieve_body($response), true);
+
+    if (
+        !is_array($result) ||
+        empty($result['success']) ||
+        !isset($result['score']) ||
+        !is_numeric($result['score'])
+    ) {
+        return false;
+    }
+
+    $expected_hostname = wp_parse_url(home_url(), PHP_URL_HOST);
+    $response_hostname = $result['hostname'] ?? '';
+
+    if (
+        !is_string($expected_hostname) ||
+        !is_string($response_hostname) ||
+        strtolower($expected_hostname) !== strtolower($response_hostname)
+    ) {
+        return false;
+    }
+
+    if (($result['action'] ?? '') !== 'gatewatch_login') {
+        return false;
+    }
+
+    return (float) $result['score'] >= 0.5;
+}
+
+/**
  * Process login form.
  */
 function gatewatch_process_login() {
@@ -245,6 +448,31 @@ function gatewatch_process_login() {
                 'response' => 403,
             ]
         );
+    }
+    
+    $settings = gatewatch_get_settings();
+    $captcha_provider = $settings['captcha_provider'] ?? 'none';
+    $captcha_version = $settings['recaptcha_version'] ?? 'v3';
+
+    if ($captcha_provider !== 'none') {
+        $captcha_valid = false;
+
+        if ($captcha_provider === 'turnstile') {
+            $captcha_valid = gatewatch_verify_turnstile();
+        } elseif ($captcha_provider === 'recaptcha') {
+            if ($captcha_version === 'v2') {
+                $captcha_valid = gatewatch_verify_recaptcha_v2();
+            } elseif ($captcha_version === 'v3') {
+                $captcha_valid = gatewatch_verify_recaptcha_v3();
+            }
+        }
+
+        if (!$captcha_valid) {
+            wp_safe_redirect(
+                add_query_arg('login', 'captcha_failed', gatewatch_get_login_url())
+            );
+            exit;
+        }
     }
 
     $username = isset($_POST['log']) && is_string($_POST['log'])

@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: id_ID\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Log In"
+msgstr "Masuk"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "Umum"
+
+msgid "Design"
+msgstr "Desain"
+
+msgid "Redirects"
+msgstr "Pengalihan"
+
+msgid "Captcha"
+msgstr "Captcha"
+
+msgid "General Settings"
+msgstr "Pengaturan Umum"
+
+msgid "Configure your custom login page."
+msgstr "Atur halaman login kustom Anda."
+
+msgid "Enable Gatewatch"
+msgstr "Aktifkan Gatewatch"
+
+msgid "Enable custom login page"
+msgstr "Aktifkan halaman login kustom"
+
+msgid "Login URL"
+msgstr "URL Login"
+
+msgid "Button Text"
+msgstr "Teks Tombol"
+
+msgid "Save Settings"
+msgstr "Simpan Pengaturan"
+
+msgid "Logo"
+msgstr "Logo"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "Sesuaikan logo yang ditampilkan di halaman login Anda."
+
+msgid "Logo Image"
+msgstr "Gambar Logo"
+
+msgid "Select Logo"
+msgstr "Pilih Logo"
+
+msgid "Remove Logo"
+msgstr "Hapus Logo"
+
+msgid "Logo Max Width"
+msgstr "Lebar Maksimum Logo"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "Lebar maksimum logo. Tinggi akan menyesuaikan secara otomatis."
+
+msgid "Login Button"
+msgstr "Tombol Login"
+
+msgid "Customize the appearance of the login button."
+msgstr "Sesuaikan tampilan tombol login."
+
+msgid "Background"
+msgstr "Latar Belakang"
+
+msgid "Text Color"
+msgstr "Warna Teks"
+
+msgid "Hover Background"
+msgstr "Latar Belakang Saat Disorot"
+
+msgid "Hover Text Color"
+msgstr "Warna Teks Saat Disorot"
+
+msgid "Login logo"
+msgstr "Logo login"
+
+msgid "Decrease logo width"
+msgstr "Kurangi lebar logo"
+
+msgid "Increase logo width"
+msgstr "Tambah lebar logo"
+
+msgid "Role Redirects"
+msgstr "Pengalihan Berdasarkan Peran"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "Pilih ke mana pengguna akan dialihkan setelah berhasil login."
+
+msgid "Default WP Admin"
+msgstr "Admin WordPress Default"
+
+msgid "Default Homepage"
+msgstr "Halaman Beranda Default"
+
+msgid "WooCommerce My Account"
+msgstr "Akun Saya WooCommerce"
+
+msgid "CAPTCHA Protection"
+msgstr "Perlindungan CAPTCHA"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "Lindungi formulir Anda dari pengiriman otomatis dan bot yang tidak diinginkan."
+
+msgid "CAPTCHA Provider"
+msgstr "Penyedia CAPTCHA"
+
+msgid "Disabled"
+msgstr "Dinonaktifkan"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "Atur kredensial Cloudflare Turnstile Anda."
+
+msgid "Get your API keys"
+msgstr "Dapatkan Kunci API"
+
+msgid "Site Key"
+msgstr "Kunci Situs"
+
+msgid "Secret Key"
+msgstr "Kunci Rahasia"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "Tersimpan — kosongkan untuk mempertahankan kunci saat ini"
+
+msgid "Enter your secret key"
+msgstr "Masukkan kunci rahasia Anda"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "Atur kredensial Google reCAPTCHA Anda."
+
+msgid "reCAPTCHA Version"
+msgstr "Versi reCAPTCHA"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3 (Berbasis Skor)"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2 (Kotak Centang)"
+
+msgid "Select Login Logo"
+msgstr "Pilih Logo Login"
+
+msgid "Use this logo"
+msgstr "Gunakan logo ini"
+
+msgid "Not Found"
+msgstr "Tidak Ditemukan"
+
+msgid "404 Not Found"
+msgstr "404 Tidak Ditemukan"
+
+msgid "Invalid login request."
+msgstr "Permintaan login tidak valid."
+
+msgid "Login Error"
+msgstr "Kesalahan Login"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch: Template login tidak ditemukan."
+
+msgid "%s - Log In"
+msgstr "%s - Masuk"
+
+msgid "Incorrect username or password."
+msgstr "Nama pengguna atau kata sandi salah."
+
+msgid "Username or Email"
+msgstr "Nama Pengguna atau Email"
+
+msgid "Password"
+msgstr "Kata Sandi"
+
+msgid "Remember Me"
+msgstr "Ingat Saya"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "Verifikasi CAPTCHA gagal. Silakan coba lagi."
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "Anda tidak memiliki izin untuk mengatur ulang pengaturan Gatewatch."
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "Mulai dari awal! Gatewatch telah dikembalikan ke pengaturan pabrik."
+
+msgid "Factory Reset"
+msgstr "Reset ke Pengaturan Pabrik"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "Ingin memulai dari awal atau ada sesuatu yang rusak? Kembalikan Gatewatch ke kondisi awal. Semua pengaturan plugin akan dikembalikan ke nilai default."
+
+msgid "Reset Gatewatch"
+msgstr "Reset Gatewatch"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "Apakah Anda yakin? Tindakan ini akan mengatur ulang semua pengaturan Gatewatch."
+
+msgid "Please wait..."
+msgstr "Harap tunggu..."

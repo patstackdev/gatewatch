@@ -1,0 +1,225 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: ko_KR\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Log In"
+msgstr "로그인"
+
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+msgid "General"
+msgstr "일반"
+
+msgid "Design"
+msgstr "디자인"
+
+msgid "Redirects"
+msgstr "리디렉션"
+
+msgid "Captcha"
+msgstr "CAPTCHA"
+
+msgid "General Settings"
+msgstr "일반 설정"
+
+msgid "Configure your custom login page."
+msgstr "사용자 정의 로그인 페이지를 설정합니다."
+
+msgid "Enable Gatewatch"
+msgstr "Gatewatch 활성화"
+
+msgid "Enable custom login page"
+msgstr "사용자 정의 로그인 페이지 활성화"
+
+msgid "Login URL"
+msgstr "로그인 URL"
+
+msgid "Button Text"
+msgstr "버튼 텍스트"
+
+msgid "Save Settings"
+msgstr "설정 저장"
+
+msgid "Logo"
+msgstr "로고"
+
+msgid "Customize the logo displayed on your login page."
+msgstr "로그인 페이지에 표시되는 로고를 사용자 정의합니다."
+
+msgid "Logo Image"
+msgstr "로고 이미지"
+
+msgid "Select Logo"
+msgstr "로고 선택"
+
+msgid "Remove Logo"
+msgstr "로고 제거"
+
+msgid "Logo Max Width"
+msgstr "로고 최대 너비"
+
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "로고의 최대 너비입니다. 높이는 자동으로 조정됩니다."
+
+msgid "Login Button"
+msgstr "로그인 버튼"
+
+msgid "Customize the appearance of the login button."
+msgstr "로그인 버튼의 모양을 사용자 정의합니다."
+
+msgid "Background"
+msgstr "배경"
+
+msgid "Text Color"
+msgstr "텍스트 색상"
+
+msgid "Hover Background"
+msgstr "마우스 오버 시 배경"
+
+msgid "Hover Text Color"
+msgstr "마우스 오버 시 텍스트 색상"
+
+msgid "Login logo"
+msgstr "로그인 로고"
+
+msgid "Decrease logo width"
+msgstr "로고 너비 줄이기"
+
+msgid "Increase logo width"
+msgstr "로고 너비 늘리기"
+
+msgid "Role Redirects"
+msgstr "사용자 역할별 리디렉션"
+
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "로그인에 성공한 후 사용자가 이동할 페이지를 선택합니다."
+
+msgid "Default WP Admin"
+msgstr "기본 WordPress 관리자 화면"
+
+msgid "Default Homepage"
+msgstr "기본 홈페이지"
+
+msgid "WooCommerce My Account"
+msgstr "WooCommerce 내 계정"
+
+msgid "CAPTCHA Protection"
+msgstr "CAPTCHA 보호"
+
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "자동 제출 및 원치 않는 봇으로부터 양식을 보호합니다."
+
+msgid "CAPTCHA Provider"
+msgstr "CAPTCHA 제공업체"
+
+msgid "Disabled"
+msgstr "비활성화"
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "Cloudflare Turnstile 인증 정보를 설정합니다."
+
+msgid "Get your API keys"
+msgstr "API 키 가져오기"
+
+msgid "Site Key"
+msgstr "사이트 키"
+
+msgid "Secret Key"
+msgstr "시크릿 키"
+
+msgid "Saved — leave blank to keep current key"
+msgstr "저장됨 — 현재 키를 유지하려면 비워 두세요"
+
+msgid "Enter your secret key"
+msgstr "시크릿 키를 입력하세요"
+
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "Google reCAPTCHA 인증 정보를 설정합니다."
+
+msgid "reCAPTCHA Version"
+msgstr "reCAPTCHA 버전"
+
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3 (점수 기반)"
+
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2 (체크박스)"
+
+msgid "Select Login Logo"
+msgstr "로그인 로고 선택"
+
+msgid "Use this logo"
+msgstr "이 로고 사용"
+
+msgid "Not Found"
+msgstr "찾을 수 없음"
+
+msgid "404 Not Found"
+msgstr "404 페이지를 찾을 수 없음"
+
+msgid "Invalid login request."
+msgstr "잘못된 로그인 요청입니다."
+
+msgid "Login Error"
+msgstr "로그인 오류"
+
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch: 로그인 템플릿을 찾을 수 없습니다."
+
+msgid "%s - Log In"
+msgstr "%s - 로그인"
+
+msgid "Incorrect username or password."
+msgstr "사용자 이름 또는 비밀번호가 올바르지 않습니다."
+
+msgid "Username or Email"
+msgstr "사용자 이름 또는 이메일"
+
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Remember Me"
+msgstr "로그인 상태 유지"
+
+msgid "CAPTCHA verification failed. Please try again."
+msgstr "CAPTCHA 인증에 실패했습니다. 다시 시도해 주세요."
+
+msgid "You do not have permission to reset Gatewatch settings."
+msgstr "Gatewatch 설정을 초기화할 권한이 없습니다."
+
+msgid "Fresh start! Gatewatch is back to its factory settings."
+msgstr "새롭게 시작하세요! Gatewatch가 초기 설정으로 복원되었습니다."
+
+msgid "Factory Reset"
+msgstr "초기 설정으로 복원"
+
+msgid "Time for a fresh start or something broke? Send Gatewatch back to day one. All plugin settings will be restored to their defaults."
+msgstr "새롭게 시작하고 싶거나 문제가 발생했나요? Gatewatch를 처음 상태로 되돌리세요. 플러그인의 모든 설정이 기본값으로 복원됩니다."
+
+msgid "Reset Gatewatch"
+msgstr "Gatewatch 초기화"
+
+msgid "Are you sure? This will reset all Gatewatch settings."
+msgstr "정말 진행하시겠습니까? Gatewatch의 모든 설정이 초기화됩니다."
+
+msgid "Please wait..."
+msgstr "잠시 기다려 주세요..."

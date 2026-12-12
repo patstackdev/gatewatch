@@ -7,39 +7,40 @@ License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tested up to: 7.2
 
-Customize your login URL, branding, and role-based redirects for a cleaner login experience.
+Customize your WordPress login URL, branding, and role-based redirects for a cleaner, more controlled login experience.
 
 == Description ==
 
-Gatewatch gives you more control over your WordPress login experience.
+**Your WordPress login. Your rules.**
 
-Replace the default WordPress login URL with a custom one, keep the standard login endpoints hidden from logged-out visitors, customize your login page, and configure role-based redirects.
+Gatewatch gives you more control over how users access your WordPress website.
 
-No unnecessary complexity. Just a cleaner, more controlled login experience.
+Replace the default WordPress login URL with a custom slug, restrict access to standard login endpoints, customize your login page, and decide where users land after signing in.
 
-**Take control of your WordPress login.**
+Whether you're looking for a cleaner login experience or an extra layer of access control, Gatewatch keeps things simple.
+
+**Less default. More control.**
 
 == Features ==
 
 * **Custom Login URL** – Replace the default WordPress login URL with your own custom slug.
-* **Hide Default Login** – Prevent logged-out visitors from accessing the default wp-login.php endpoint.
-* **Protect WP Admin** – Restrict access to wp-admin for logged-out visitors while allowing necessary WordPress AJAX and admin-post requests.
-* **Custom Login Page** – Use a dedicated frontend login page instead of the default WordPress login screen.
-* **Custom Branding** – Add your own logo and control its maximum width.
-* **Button Customization** – Customize login button colors, text colors, and hover states.
-* **Role-Based Redirects** – Choose where users are sent after successfully logging in.
-* **Simple Configuration** – Manage everything through the WordPress administration panel.
+* **Hide Default Login** – Restrict access to the standard `wp-login.php` endpoint for logged-out visitors.
+* **WP Admin Protection** – Restrict access to the WordPress admin area for logged-out visitors while allowing necessary AJAX and admin-post requests.
+* **Custom Login Page** – Replace the standard WordPress login screen with a dedicated frontend login page.
+* **Custom Branding** – Upload your own logo and control its maximum width.
+* **Login Button Styling** – Customize button backgrounds, text colors, and hover states.
+* **Role-Based Redirects** – Choose where users are redirected after successfully logging in.
+* **Simple Settings** – Configure everything from one place in your WordPress dashboard.
 
 == Installation ==
 
-1. Upload the `gatewatch` folder to the `/wp-content/plugins/` directory, or install the plugin through the WordPress Plugins screen.
-2. Activate Gatewatch through the Plugins menu.
-3. Navigate to Settings → Gatewatch.
-4. Enable Gatewatch.
-5. Configure your custom login URL.
-6. Customize the login page under the Design tab.
-7. Configure role redirects if needed.
-8. Save your settings.
+1. Upload the `gatewatch` folder to the `/wp-content/plugins/` directory, or install Gatewatch through the WordPress Plugins screen.
+2. Activate Gatewatch through the **Plugins** menu.
+3. Navigate to **Settings → Gatewatch**.
+4. Enable Gatewatch and configure your custom login URL.
+5. Customize your login page under the **Design** tab.
+6. Configure role-based redirects under the **Redirects** tab.
+7. Save your settings.
 
 **Important:** Remember your custom login URL. Once Gatewatch is enabled, the default login endpoint will no longer be available to logged-out visitors.
 
@@ -51,7 +52,7 @@ Visit the custom login URL configured in Gatewatch settings.
 
 = Can I customize the login page? =
 
-Yes. You can upload your own logo, adjust its maximum width, customize the login button text, and configure button and hover colors.
+Yes. You can upload your own logo, adjust its maximum width, customize the login button text, and change button and hover colors.
 
 = Can I redirect users based on their roles? =
 
@@ -65,11 +66,11 @@ Available destinations include:
 
 = Does Gatewatch replace the default WordPress login page? =
 
-Yes. Gatewatch provides a dedicated login page using your configured custom URL and restricts access to the default login endpoint.
+Yes. Gatewatch provides a dedicated login page at your configured custom URL and restricts access to the default login endpoint.
 
 = What happens if I enter an incorrect password? =
 
-Gatewatch displays a login error on the custom login page without redirecting the user to the default WordPress login screen.
+Gatewatch displays a login error on your custom login page instead of sending users back to the default WordPress login screen.
 
 = Does Gatewatch require WooCommerce? =
 
@@ -77,19 +78,43 @@ No. Gatewatch works independently of WooCommerce.
 
 == Screenshots ==
 
-1. Gatewatch general settings.
-2. Custom login page design settings.
+1. General settings.
+2. Login page design settings.
 3. Role-based redirect settings.
-4. Custom frontend login page.
+4. Captcha settings.
+5. Custom frontend login page.
+
+== Translations ==
+
+Gatewatch includes translations for the following languages:
+
+- German
+- Spanish
+- French
+- Italian
+- Portuguese (Brazil)
+- Dutch
+- Russian
+- Japanese
+- Chinese (Simplified)
+- Korean
+- Arabic
+- Hindi
+- Polish
+- Turkish
+- Indonesian
+- Thai
+
+**Translation note:** These translations were generated with the assistance of AI. They may not be perfect, so feedback and corrections from native speakers are welcome.
 
 == Changelog ==
 
 = 1.0.0 =
 * Initial release.
-* Custom WordPress login URL.
-* Default login endpoint protection.
-* Logged-out WP Admin access restriction.
-* Custom frontend login page.
-* Custom logo and login button styling.
-* Role-based login redirects.
-* CAPTCHA provider configuration settings.
+* Added custom WordPress login URLs.
+* Added protection for the default login endpoint.
+* Added logged-out WP Admin access restrictions.
+* Added a custom frontend login page.
+* Added custom logo and login button styling.
+* Added role-based login redirects.
+* Added CAPTCHA provider configuration settings.
