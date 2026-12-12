@@ -1,4 +1,4 @@
-=== Gatewatch – Custom Login & Access Control ===
+=== Gatewatch – Custom Admin Login Page ===
 Contributors: patrick
 Tags: custom login, login security, hide wp-login, login redirect, custom login page
 Requires PHP: 7.4
@@ -7,7 +7,7 @@ License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tested up to: 7.2
 
-Customize your WordPress login URL, branding, and role-based redirects for a cleaner, more controlled login experience.
+Lock down your WordPress login by hiding default login and admin pages, using a custom login URL, and adding CAPTCHA protection.
 
 For more information, documentation, and support, visit:
 https://www.patrickcodes.com/plugins/gatewatch-login-wordpress
@@ -16,11 +16,11 @@ https://www.patrickcodes.com/plugins/gatewatch-login-wordpress
 
 **Your WordPress login. Your rules.**
 
-Gatewatch gives you more control over how users access your WordPress website.
+Gatewatch gives you more control over how users access your WordPress website, with an extra layer of security against unwanted access.
 
-Replace the default WordPress login URL with a custom slug, restrict access to standard login endpoints, customize your login page, and decide where users land after signing in.
+Replace the default WordPress login URL with a custom slug, hide the standard WordPress login and admin pages from unauthorized visitors, restrict access to standard login endpoints, customize your login page, and decide where users land after signing in.
 
-Whether you're looking for a cleaner login experience or an extra layer of access control, Gatewatch keeps things simple.
+Whether you're looking to improve login security, keep the usual WordPress login and admin pages out of sight, or create a cleaner login experience, Gatewatch keeps things simple.
 
 **Less default. More control.**
 
