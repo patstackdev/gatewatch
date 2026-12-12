@@ -1,0 +1,263 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: gatewatch.php
+msgid "Log In"
+msgstr "Iniciar sesión"
+
+#: includes/admin.php
+msgid "Gatewatch"
+msgstr "Gatewatch"
+
+#: includes/admin.php
+msgid "General"
+msgstr "General"
+
+#: includes/admin.php
+msgid "Design"
+msgstr "Diseño"
+
+#: includes/admin.php
+msgid "Redirects"
+msgstr "Redirecciones"
+
+#: includes/admin.php
+msgid "Captcha"
+msgstr "Captcha"
+
+#: includes/admin.php
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+#: includes/admin.php
+msgid "Configure your custom login page."
+msgstr "Configura tu página de inicio de sesión personalizada."
+
+#: includes/admin.php
+msgid "Enable Gatewatch"
+msgstr "Activar Gatewatch"
+
+#: includes/admin.php
+msgid "Enable custom login page"
+msgstr "Activar página de inicio de sesión personalizada"
+
+#: includes/admin.php
+msgid "Login URL"
+msgstr "URL de inicio de sesión"
+
+#: includes/admin.php
+msgid "Button Text"
+msgstr "Texto del botón"
+
+#: includes/admin.php
+msgid "Save Settings"
+msgstr "Guardar ajustes"
+
+#: includes/admin.php
+msgid "Logo"
+msgstr "Logotipo"
+
+#: includes/admin.php
+msgid "Customize the logo displayed on your login page."
+msgstr "Personaliza el logotipo que se muestra en tu página de inicio de sesión."
+
+#: includes/admin.php
+msgid "Logo Image"
+msgstr "Imagen del logotipo"
+
+#: includes/admin.php
+msgid "Select Logo"
+msgstr "Seleccionar logotipo"
+
+#: includes/admin.php
+msgid "Remove Logo"
+msgstr "Eliminar logotipo"
+
+#: includes/admin.php
+msgid "Logo Max Width"
+msgstr "Ancho máximo del logotipo"
+
+#: includes/admin.php
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr "Ancho máximo del logotipo. La altura se ajustará automáticamente."
+
+#: includes/admin.php
+msgid "Login Button"
+msgstr "Botón de inicio de sesión"
+
+#: includes/admin.php
+msgid "Customize the appearance of the login button."
+msgstr "Personaliza la apariencia del botón de inicio de sesión."
+
+#: includes/admin.php
+msgid "Background"
+msgstr "Fondo"
+
+#: includes/admin.php
+msgid "Text Color"
+msgstr "Color del texto"
+
+#: includes/admin.php
+msgid "Hover Background"
+msgstr "Fondo al pasar el cursor"
+
+#: includes/admin.php
+msgid "Hover Text Color"
+msgstr "Color del texto al pasar el cursor"
+
+#: includes/admin.php
+msgid "Login logo"
+msgstr "Logotipo de inicio de sesión"
+
+#: includes/admin.php
+msgid "Decrease logo width"
+msgstr "Reducir el ancho del logotipo"
+
+#: includes/admin.php
+msgid "Increase logo width"
+msgstr "Aumentar el ancho del logotipo"
+
+#: includes/admin.php
+msgid "Role Redirects"
+msgstr "Redirecciones por rol"
+
+#: includes/admin.php
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr "Elige a dónde deben ser redirigidos los usuarios después de iniciar sesión correctamente."
+
+#: includes/admin.php
+msgid "Default WP Admin"
+msgstr "Panel de administración predeterminado"
+
+#: includes/admin.php
+msgid "Default Homepage"
+msgstr "Página de inicio predeterminada"
+
+#: includes/admin.php
+msgid "WooCommerce My Account"
+msgstr "Mi cuenta de WooCommerce"
+
+#: includes/admin.php
+msgid "CAPTCHA Protection"
+msgstr "Protección CAPTCHA"
+
+#: includes/admin.php
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr "Protege tus formularios contra envíos automatizados y bots no deseados."
+
+#: includes/admin.php
+msgid "CAPTCHA Provider"
+msgstr "Proveedor de CAPTCHA"
+
+#: includes/admin.php
+msgid "Disabled"
+msgstr "Desactivado"
+
+#: includes/admin.php
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+#: includes/admin.php
+msgid "Google reCAPTCHA"
+msgstr "Google reCAPTCHA"
+
+#: includes/admin.php
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr "Configura tus credenciales de Cloudflare Turnstile."
+
+#: includes/admin.php
+msgid "Get your API keys"
+msgstr "Obtener tus claves API"
+
+#: includes/admin.php
+msgid "Site Key"
+msgstr "Clave del sitio"
+
+#: includes/admin.php
+msgid "Secret Key"
+msgstr "Clave secreta"
+
+#: includes/admin.php
+msgid "Saved — leave blank to keep current key"
+msgstr "Guardada — deja el campo en blanco para conservar la clave actual"
+
+#: includes/admin.php
+msgid "Enter your secret key"
+msgstr "Introduce tu clave secreta"
+
+#: includes/admin.php
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr "Configura tus credenciales de Google reCAPTCHA."
+
+#: includes/admin.php
+msgid "reCAPTCHA Version"
+msgstr "Versión de reCAPTCHA"
+
+#: includes/admin.php
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr "reCAPTCHA v3 (basado en puntuación)"
+
+#: includes/admin.php
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr "reCAPTCHA v2 (casilla de verificación)"
+
+#: includes/admin.php
+msgid "Select Login Logo"
+msgstr "Seleccionar logotipo de inicio de sesión"
+
+#: includes/admin.php
+msgid "Use this logo"
+msgstr "Usar este logotipo"
+
+#: includes/frontend.php
+msgid "Not Found"
+msgstr "No encontrado"
+
+#: includes/frontend.php
+msgid "404 Not Found"
+msgstr "404 No encontrado"
+
+#: includes/frontend.php
+msgid "Invalid login request."
+msgstr "Solicitud de inicio de sesión no válida."
+
+#: includes/frontend.php
+msgid "Login Error"
+msgstr "Error de inicio de sesión"
+
+#: includes/frontend.php
+msgid "Gatewatch: Login template not found."
+msgstr "Gatewatch: No se encontró la plantilla de inicio de sesión."
+
+#: templates/login.php
+msgid "%s - Log In"
+msgstr "%s - Iniciar sesión"
+
+#: templates/login.php
+msgid "Incorrect username or password."
+msgstr "Nombre de usuario o contraseña incorrectos."
+
+#: templates/login.php
+msgid "Username or Email"
+msgstr "Nombre de usuario o correo electrónico"
+
+#: templates/login.php
+msgid "Password"
+msgstr "Contraseña"
+
+#: templates/login.php
+msgid "Remember Me"
+msgstr "Recuérdame"

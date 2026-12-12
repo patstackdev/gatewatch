@@ -1,0 +1,261 @@
+# Copyright (C) 2026 Patrick
+# This file is distributed under the same license as the Gatewatch plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Gatewatch 1.0.0\n"
+"Report-Msgid-Bugs-To: https://www.patrickcodes.com\n"
+"POT-Creation-Date: 2026-12-12 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: gatewatch\n"
+"X-Generator: ChatGPT\n"
+
+#: gatewatch.php
+msgid "Log In"
+msgstr ""
+
+#: includes/admin.php
+msgid "Gatewatch"
+msgstr ""
+
+#: includes/admin.php
+msgid "General"
+msgstr ""
+
+#: includes/admin.php
+msgid "Design"
+msgstr ""
+
+#: includes/admin.php
+msgid "Redirects"
+msgstr ""
+
+#: includes/admin.php
+msgid "Captcha"
+msgstr ""
+
+#: includes/admin.php
+msgid "General Settings"
+msgstr ""
+
+#: includes/admin.php
+msgid "Configure your custom login page."
+msgstr ""
+
+#: includes/admin.php
+msgid "Enable Gatewatch"
+msgstr ""
+
+#: includes/admin.php
+msgid "Enable custom login page"
+msgstr ""
+
+#: includes/admin.php
+msgid "Login URL"
+msgstr ""
+
+#: includes/admin.php
+msgid "Button Text"
+msgstr ""
+
+#: includes/admin.php
+msgid "Save Settings"
+msgstr ""
+
+#: includes/admin.php
+msgid "Logo"
+msgstr ""
+
+#: includes/admin.php
+msgid "Customize the logo displayed on your login page."
+msgstr ""
+
+#: includes/admin.php
+msgid "Logo Image"
+msgstr ""
+
+#: includes/admin.php
+msgid "Select Logo"
+msgstr ""
+
+#: includes/admin.php
+msgid "Remove Logo"
+msgstr ""
+
+#: includes/admin.php
+msgid "Logo Max Width"
+msgstr ""
+
+#: includes/admin.php
+msgid "Maximum width of the logo. Height will scale automatically."
+msgstr ""
+
+#: includes/admin.php
+msgid "Login Button"
+msgstr ""
+
+#: includes/admin.php
+msgid "Customize the appearance of the login button."
+msgstr ""
+
+#: includes/admin.php
+msgid "Background"
+msgstr ""
+
+#: includes/admin.php
+msgid "Text Color"
+msgstr ""
+
+#: includes/admin.php
+msgid "Hover Background"
+msgstr ""
+
+#: includes/admin.php
+msgid "Hover Text Color"
+msgstr ""
+
+#: includes/admin.php
+msgid "Login logo"
+msgstr ""
+
+#: includes/admin.php
+msgid "Decrease logo width"
+msgstr ""
+
+#: includes/admin.php
+msgid "Increase logo width"
+msgstr ""
+
+#: includes/admin.php
+msgid "Role Redirects"
+msgstr ""
+
+#: includes/admin.php
+msgid "Choose where users should be redirected after successfully logging in."
+msgstr ""
+
+#: includes/admin.php
+msgid "Default WP Admin"
+msgstr ""
+
+#: includes/admin.php
+msgid "Default Homepage"
+msgstr ""
+
+#: includes/admin.php
+msgid "WooCommerce My Account"
+msgstr ""
+
+#: includes/admin.php
+msgid "CAPTCHA Protection"
+msgstr ""
+
+#: includes/admin.php
+msgid "Protect your forms against automated submissions and unwanted bots."
+msgstr ""
+
+#: includes/admin.php
+msgid "CAPTCHA Provider"
+msgstr ""
+
+#: includes/admin.php
+msgid "Disabled"
+msgstr ""
+
+#: includes/admin.php
+msgid "Cloudflare Turnstile"
+msgstr ""
+
+#: includes/admin.php
+msgid "Google reCAPTCHA"
+msgstr ""
+
+#: includes/admin.php
+msgid "Configure your Cloudflare Turnstile credentials."
+msgstr ""
+
+#: includes/admin.php
+msgid "Get your API keys"
+msgstr ""
+
+#: includes/admin.php
+msgid "Site Key"
+msgstr ""
+
+#: includes/admin.php
+msgid "Secret Key"
+msgstr ""
+
+#: includes/admin.php
+msgid "Saved — leave blank to keep current key"
+msgstr ""
+
+#: includes/admin.php
+msgid "Enter your secret key"
+msgstr ""
+
+#: includes/admin.php
+msgid "Configure your Google reCAPTCHA credentials."
+msgstr ""
+
+#: includes/admin.php
+msgid "reCAPTCHA Version"
+msgstr ""
+
+#: includes/admin.php
+msgid "reCAPTCHA v3 (Score-based)"
+msgstr ""
+
+#: includes/admin.php
+msgid "reCAPTCHA v2 (Checkbox)"
+msgstr ""
+
+#: includes/admin.php
+msgid "Select Login Logo"
+msgstr ""
+
+#: includes/admin.php
+msgid "Use this logo"
+msgstr ""
+
+#: includes/frontend.php
+msgid "Not Found"
+msgstr ""
+
+#: includes/frontend.php
+msgid "404 Not Found"
+msgstr ""
+
+#: includes/frontend.php
+msgid "Invalid login request."
+msgstr ""
+
+#: includes/frontend.php
+msgid "Login Error"
+msgstr ""
+
+#: includes/frontend.php
+msgid "Gatewatch: Login template not found."
+msgstr ""
+
+#: templates/login.php
+msgid "%s - Log In"
+msgstr ""
+
+#: templates/login.php
+msgid "Incorrect username or password."
+msgstr ""
+
+#: templates/login.php
+msgid "Username or Email"
+msgstr ""
+
+#: templates/login.php
+msgid "Password"
+msgstr ""
+
+#: templates/login.php
+msgid "Remember Me"
+msgstr ""
