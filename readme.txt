@@ -9,6 +9,9 @@ Tested up to: 7.2
 
 Customize your WordPress login URL, branding, and role-based redirects for a cleaner, more controlled login experience.
 
+For more information, documentation, and support, visit:
+https://www.patrickcodes.com/plugins/gatewatch-login-wordpress
+
 == Description ==
 
 **Your WordPress login. Your rules.**
